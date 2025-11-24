@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Banco Oficial de Preguntas AFP</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; background: #f9f9f9; }
+    h1 { text-align: center; }
+    input { width: 100%; padding: 10px; margin-bottom: 20px; font-size: 16px; }
+    .pregunta { 
+      margin-bottom: 20px; 
+      padding: 15px; 
+      border: 1px solid #ccc; 
+      border-radius: 5px; 
+      background: #fff; 
+    }
+    .respuesta { color: green; font-weight: bold; }
+    .contador { margin-bottom: 15px; font-style: italic; }
+  </style>
+</head>
+<body>
+  <h1>Banco Oficial de Preguntas AFP</h1>
+  <input type="text" id="buscador" placeholder="Escribe palabra o frase (ej: tributaria, opción tributaria)...">
+  <div id="contador" class="contador"></div>
+  <div id="resultados"></div>
+
+  <script>
+    const resultados = document.getElementById("resultados");
+    const buscador = document.getElementById("buscador");
+    const contador = document.getElementById("contador");
+
+    // Normalizar texto: minúsculas, sin acentos, sin puntuación
+    function normalizar(texto) {
+      return texto
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "") // elimina acentos
+        .replace(/[^\w\s]/g, "");        // elimina puntuación
+    }
+
+    function mostrarPreguntas(lista) {
+      resultados.innerHTML = "";
+      contador.innerHTML = `Se encontraron ${lista.length} preguntas`;
+      if (lista.length === 0) {
+        resultados.innerHTML = "<p>No se encontraron coincidencias.</p>";
+        return;
+      }
+      lista.forEach(p => {
+        resultados.innerHTML += `
+          <div class="pregunta">
+            <strong>Pregunta ${p.id}:</strong> ${p.pregunta}<br>
+            a. ${p.alternativas[0]}<br>
+            b. ${p.alternativas[1]}<br>
+            c. ${p.alternativas[2]}<br>
+            d. ${p.alternativas[3]}<br>
+            <span class="respuesta">✅ Respuesta oficial: ${p.respuestaLetra}. ${p.respuestaTexto}</span>
+          </div>
+        `;
+      });
+    }
+
+    let preguntas = [];
+
+    fetch("preguntas.json")
+      .then(resp => resp.json())
+      .then(data => {
+        preguntas = data;
+        mostrarPreguntas(preguntas);
+
+        buscador.addEventListener("input", function() {
+          const texto = normalizar(this.value.trim());
+          if (texto === "") {
+            mostrarPreguntas(preguntas);
+          } else {
+            const filtradas = preguntas.filter(p => {
+              const campos = [
+                normalizar(p.pregunta),
+                normalizar(p.respuestaTexto),
+                normalizar(p.respuestaLetra),
+                ...p.alternativas.map(a => normalizar(a)),
+                p.tema ? normalizar(p.tema) : ""
+              ];
+              // Coincidencia directa de la frase completa en cualquier campo
+              return campos.some(campo => campo.includes(texto));
+            });
+            mostrarPreguntas(filtradas);
+          }
+        });
+      })
+      .catch(err => {
+        resultados.innerHTML = "<p>Error al cargar preguntas.json. Verifica que esté en la misma carpeta que index.html.</p>";
+        console.error(err);
+      });
+  </script>
+</body>
+</html>

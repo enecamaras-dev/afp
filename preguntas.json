@@ -1,0 +1,2099 @@
+[
+  {
+    "id": 1,
+    "pregunta": "¿Qué organismo supervisa a las AFP en Chile?",
+    "alternativas": [
+      "Superintendencia de Pensiones",
+      "Ministerio de Hacienda",
+      "Banco Central",
+      "Instituto de Previsión Social"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Superintendencia de Pensiones"
+  },
+  {
+    "id": 2,
+    "pregunta": "¿Cuál es la edad legal para pensionarse por vejez en hombres?",
+    "alternativas": ["60 años", "65 años", "70 años", "62 años"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "65 años"
+  },
+  {
+    "id": 3,
+    "pregunta": "¿Cuál es la edad legal para pensionarse por vejez en mujeres?",
+    "alternativas": ["55 años", "60 años", "65 años", "62 años"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "60 años"
+  },
+  {
+    "id": 4,
+    "pregunta": "El Bono de Reconocimiento se solicita en:",
+    "alternativas": ["AFP", "Superintendencia de Pensiones", "Instituto de Previsión Social (IPS)", "Ministerio de Hacienda"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Instituto de Previsión Social (IPS)"
+  },
+  {
+    "id": 5,
+    "pregunta": "El Bono de Reconocimiento se paga en:",
+    "alternativas": [
+      "Cuenta de capitalización individual del afiliado",
+      "Cuenta corriente del afiliado",
+      "Cuenta de ahorro voluntario del afiliado",
+      "Cuenta de salud del afiliado"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Cuenta de capitalización individual del afiliado"
+  },
+  {
+    "id": 6,
+    "pregunta": "El Bono de Reconocimiento se reajusta:",
+    "alternativas": ["Según la variación del IPC", "Según la variación de la UF", "Según la variación del dólar", "Según la variación de las remuneraciones imponibles"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Según la variación de la UF"
+  },
+  {
+    "id": 7,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez total recibe como pensión:",
+    "alternativas": ["50% del ingreso base", "60% del ingreso base", "70% del ingreso base", "100% del ingreso base"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "70% del ingreso base"
+  },
+  {
+    "id": 8,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez parcial recibe como pensión:",
+    "alternativas": ["25% del ingreso base", "40% del ingreso base", "50% del ingreso base", "60% del ingreso base"],
+    "respuestaLetra": "d",
+    "respuestaTexto": "60% del ingreso base"
+  },
+  {
+    "id": 9,
+    "pregunta": "¿Cuál es el plazo máximo que tiene la AFP para remitir a la Comisión Médica la solicitud de pensión de invalidez presentada por el afiliado?",
+    "alternativas": ["2 días hábiles", "5 días hábiles", "10 días hábiles", "15 días hábiles"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "5 días hábiles"
+  },
+  {
+    "id": 10,
+    "pregunta": "La pensión de invalidez parcial en el primer dictamen es:",
+    "alternativas": ["Transitoria por un año", "Transitoria por dos años", "Transitoria por tres años", "Transitoria por cuatro años"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Transitoria por tres años"
+  },
+  {
+    "id": 11,
+    "pregunta": "El afiliado declarado inválido parcial en primer dictamen, ¿qué porcentaje de ingreso base recibe?",
+    "alternativas": ["50%", "60%", "70%", "100%"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "60%"
+  },
+  {
+    "id": 12,
+    "pregunta": "El afiliado declarado inválido total en primer dictamen, ¿qué porcentaje de ingreso base recibe?",
+    "alternativas": ["50%", "60%", "70%", "100%"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "70%"
+  },
+  {
+    "id": 13,
+    "pregunta": "El afiliado declarado inválido parcial en segundo dictamen, ¿qué porcentaje de ingreso base recibe?",
+    "alternativas": ["25%", "40%", "50%", "60%"],
+    "respuestaLetra": "d",
+    "respuestaTexto": "60%"
+  },
+  {
+    "id": 14,
+    "pregunta": "El afiliado declarado inválido total en segundo dictamen, ¿qué porcentaje de ingreso base recibe?",
+    "alternativas": ["50%", "60%", "70%", "100%"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "70%"
+  },
+  {
+    "id": 15,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué beneficio adicional recibe?",
+    "alternativas": ["Bono de Reconocimiento", "Cobertura del seguro de invalidez y sobrevivencia", "PGU automática", "Subsidio de cesantía"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Cobertura del seguro de invalidez y sobrevivencia"
+  },
+  {
+    "id": 16,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con sus cotizaciones obligatorias?",
+    "alternativas": ["Se devuelven como herencia", "Se traspasan a la cuenta de ahorro voluntario", "Se destinan a financiar la pensión", "Se eliminan"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se destinan a financiar la pensión"
+  },
+  {
+    "id": 17,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con el Bono de Reconocimiento?",
+    "alternativas": ["Se elimina", "Se liquida y se abona a la cuenta individual", "Se traspasa a la PGU", "Se devuelve como herencia"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se liquida y se abona a la cuenta individual"
+  },
+  {
+    "id": 18,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la PGU?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 19,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la pensión de sobrevivencia de sus beneficiarios?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 20,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la cobertura de salud?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 21,
+    "pregunta": "La pensión de sobrevivencia para los hijos se mantiene hasta:",
+    "alternativas": ["18 años", "21 años", "24 años si estudian o son inválidos", "26 años"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "24 años si estudian o son inválidos"
+  },
+  {
+    "id": 22,
+    "pregunta": "La pensión de sobrevivencia para el cónyuge dura:",
+    "alternativas": ["Mientras viva", "Hasta que cumpla 65 años", "Hasta que contraiga nuevo matrimonio", "Hasta que cumpla 70 años"],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Mientras viva"
+  },
+  {
+    "id": 23,
+    "pregunta": "La pensión de sobrevivencia para el conviviente civil dura:",
+    "alternativas": ["Mientras viva", "Hasta que cumpla 65 años", "Hasta que contraiga nuevo matrimonio o acuerdo civil", "Hasta que cumpla 70 años"],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Mientras viva"
+  },
+  {
+    "id": 24,
+    "pregunta": "La pensión de sobrevivencia para la madre de hijos de filiación no matrimonial dura:",
+    "alternativas": ["Mientras viva", "Hasta que cumpla 65 años", "Hasta que contraiga matrimonio", "Hasta que cumpla 70 años"],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Mientras viva"
+  },
+  {
+    "id": 25,
+    "pregunta": "La pensión de sobrevivencia para el padre de hijos de filiación no matrimonial dura:",
+    "alternativas": ["Mientras viva", "Hasta que cumpla 65 años", "Hasta que contraiga matrimonio", "Hasta que cumpla 70 años"],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Mientras viva"
+  },
+  {
+    "id": 26,
+    "pregunta": "La pensión de sobrevivencia para los padres del causante dura:",
+    "alternativas": ["Mientras vivan", "Hasta que cumplan 65 años", "Hasta que contraigan matrimonio", "Hasta que cumplan 70 años"],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Mientras vivan"
+  },
+  {
+    "id": 27,
+    "pregunta": "La pensión de sobrevivencia para los hermanos inválidos del causante dura:",
+    "alternativas": ["Mientras vivan", "Hasta que cumplan 65 años", "Hasta que contraigan matrimonio", "Hasta que cumplan 70 años"],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Mientras vivan"
+  },
+  {
+    "id": 28,
+    "pregunta": "La pensión de sobrevivencia para los nietos inválidos del causante dura:",
+    "alternativas": ["Mientras vivan", "Hasta que cumplan 65 años", "Hasta que contraigan matrimonio", "Hasta que cumplan 70 años"],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Mientras vivan"
+  },
+  {
+    "id": 29,
+    "pregunta": "El afiliado que se acoge a pensión de vejez anticipada debe tener un capital suficiente para financiar una pensión igual o superior a:",
+    "alternativas": [
+      "70% del promedio de remuneraciones imponibles de los últimos 120 meses y 12 UF",
+      "60% del promedio de remuneraciones imponibles de los últimos 120 meses y 10 UF",
+      "80% del promedio de remuneraciones imponibles de los últimos 120 meses y 15 UF",
+      "100% del promedio de remuneraciones imponibles de los últimos 120 meses y 20 UF"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "70% del promedio de remuneraciones imponibles de los últimos 120 meses y 12 UF"
+  },
+  {
+    "id": 30,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad debe cumplir:",
+    "alternativas": [
+      "65 años los hombres y 60 años las mujeres",
+      "65 años los hombres y 65 años las mujeres",
+      "60 años los hombres y 60 años las mujeres",
+      "70 años los hombres y 65 años las mujeres"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "65 años los hombres y 60 años las mujeres"
+  },
+  {
+    "id": 31,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿desde cuándo se devenga la pensión?",
+    "alternativas": [
+      "Desde la fecha en que cumplió la edad legal",
+      "Desde la fecha en que suscribió la solicitud de pensión",
+      "Desde la fecha de emisión del certificado de saldo",
+      "Desde la fecha de cierre del certificado de saldo"
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Desde la fecha en que suscribió la solicitud de pensión"
+  },
+  {
+    "id": 32,
+    "pregunta": "El afiliado que se acoge a pensión de vejez anticipada, ¿qué ocurre si no cumple los requisitos de capital suficiente?",
+    "alternativas": [
+      "No puede pensionarse anticipadamente",
+      "Puede pensionarse con PGU",
+      "Puede pensionarse con retiro programado",
+      "Puede pensionarse con renta vitalicia"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "No puede pensionarse anticipadamente"
+  },
+  {
+    "id": 33,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con el Bono de Reconocimiento?",
+    "alternativas": ["Se elimina", "Se liquida y se abona a la cuenta individual", "Se traspasa a la PGU", "Se devuelve como herencia"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se liquida y se abona a la cuenta individual"
+  },
+  {
+    "id": 34,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la PGU?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 35,
+    "pregunta": "El extracto obligatorio que debe tener la AFP en un lugar de fácil acceso al público debe actualizarse:",
+    "alternativas": ["Diariamente", "Todos los días 15 de cada mes", "Mensualmente dentro de los primeros cinco días", "Mensualmente dentro de los primeros diez días"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Mensualmente dentro de los primeros cinco días"
+  },
+  {
+    "id": 36,
+    "pregunta": "El patrimonio de los Fondos de Pensiones está constituido por:",
+    "alternativas": [
+      "Sólo cotizaciones y aportes",
+      "Sólo inversiones y rentabilidad",
+      "Cotizaciones, aportes, bonos de reconocimiento e inversiones",
+      "Cotizaciones, aportes e inversiones deducidas las comisiones"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "Cotizaciones, aportes e inversiones deducidas las comisiones"
+  },
+  {
+    "id": 37,
+    "pregunta": "El valor de la cuota de cada Fondo de Pensiones se determina:",
+    "alternativas": [
+      "Dividiendo el valor total del activo del fondo por el número neto de cuotas emitidas",
+      "Multiplicando el valor total del pasivo del fondo por el número parcial de cuotas emitidas",
+      "Sumando todas las cuotas emitidas y multiplicándolas por el valor cuota del cierre del mismo día",
+      "Dividiendo el valor total del activo del fondo por el valor de la cuota del día anterior"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Dividiendo el valor total del activo del fondo por el número neto de cuotas emitidas"
+  },
+  {
+    "id": 38,
+    "pregunta": "La comisión por administración de Ahorro Previsional Voluntario corresponde a:",
+    "alternativas": ["Un porcentaje sobre el saldo administrado", "Una suma fija por acreditación", "Una suma fija mensual", "Un porcentaje por acreditación"],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Un porcentaje sobre el saldo administrado"
+  },
+  {
+  "id": 39,
+  "pregunta": "El régimen general de tributación del APV tiene como objetivo:",
+  "alternativas": [
+    "Determinar la rentabilidad real, positiva o negativa, obtenida por el afiliado en un año calendario",
+    "Calcular el porcentaje afecto a tributación de los retiros del APV efectuados en el año",
+    "Determinar la rentabilidad real de cada depósito efectuado en la Cuenta de Ahorro Voluntario",
+    "Determinar la rentabilidad nominal de los retiros de la Cuenta de Ahorro Voluntario"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Determinar la rentabilidad real, positiva o negativa, obtenida por el afiliado en un año calendario"
+},
+
+  {
+    "id": 40,
+    "pregunta": "El Bono de Reconocimiento se solicita en:",
+    "alternativas": ["AFP", "Superintendencia de Pensiones", "Instituto de Previsión Social (IPS)", "Ministerio de Hacienda"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Instituto de Previsión Social (IPS)"
+  },
+  {
+    "id": 41,
+    "pregunta": "El Bono de Reconocimiento se paga en:",
+    "alternativas": [
+      "Cuenta de capitalización individual del afiliado",
+      "Cuenta corriente del afiliado",
+      "Cuenta de ahorro voluntario del afiliado",
+      "Cuenta de salud del afiliado"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Cuenta de capitalización individual del afiliado"
+  },
+  {
+    "id": 42,
+    "pregunta": "El Bono de Reconocimiento se reajusta:",
+    "alternativas": ["Según la variación del IPC", "Según la variación de la UF", "Según la variación del dólar", "Según la variación de las remuneraciones imponibles"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Según la variación de la UF"
+  },
+  {
+    "id": 43,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez total recibe como pensión:",
+    "alternativas": ["50% del ingreso base", "60% del ingreso base", "70% del ingreso base", "100% del ingreso base"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "70% del ingreso base"
+  },
+  {
+    "id": 44,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez parcial recibe como pensión:",
+    "alternativas": ["25% del ingreso base", "40% del ingreso base", "50% del ingreso base", "60% del ingreso base"],
+    "respuestaLetra": "d",
+    "respuestaTexto": "60% del ingreso base"
+  },
+  {
+    "id": 45,
+    "pregunta": "¿Cuál es el plazo máximo que tiene la AFP para remitir a la Comisión Médica la solicitud de pensión de invalidez presentada por el afiliado?",
+    "alternativas": ["2 días hábiles", "5 días hábiles", "10 días hábiles", "15 días hábiles"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "5 días hábiles"
+  },
+  {
+    "id": 46,
+    "pregunta": "La pensión de invalidez parcial en el primer dictamen es:",
+    "alternativas": ["Transitoria por un año", "Transitoria por dos años", "Transitoria por tres años", "Transitoria por cuatro años"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Transitoria por tres años"
+  },
+  {
+    "id": 47,
+    "pregunta": "El afiliado declarado inválido parcial en primer dictamen, ¿qué porcentaje de ingreso base recibe?",
+    "alternativas": ["50%", "60%", "70%", "100%"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "60%"
+  },
+  {
+    "id": 48,
+    "pregunta": "El afiliado declarado inválido total en primer dictamen, ¿qué porcentaje de ingreso base recibe?",
+    "alternativas": ["50%", "60%", "70%", "100%"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "70%"
+  },
+  {
+    "id": 49,
+    "pregunta": "El afiliado declarado inválido parcial en segundo dictamen, ¿qué porcentaje de ingreso base recibe?",
+    "alternativas": ["25%", "40%", "50%", "60%"],
+    "respuestaLetra": "d",
+    "respuestaTexto": "60%"
+  },
+  {
+    "id": 50,
+    "pregunta": "El afiliado declarado inválido total en segundo dictamen, ¿qué porcentaje de ingreso base recibe?",
+    "alternativas": ["50%", "60%", "70%", "100%"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "70%"
+  },
+  {
+    "id": 51,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué beneficio adicional recibe?",
+    "alternativas": ["Bono de Reconocimiento", "Cobertura del seguro de invalidez y sobrevivencia", "PGU automática", "Subsidio de cesantía"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Cobertura del seguro de invalidez y sobrevivencia"
+  },
+  {
+    "id": 52,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con sus cotizaciones obligatorias?",
+    "alternativas": ["Se devuelven como herencia", "Se traspasan a la cuenta de ahorro voluntario", "Se destinan a financiar la pensión", "Se eliminan"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se destinan a financiar la pensión"
+  },
+  {
+    "id": 53,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con el Bono de Reconocimiento?",
+    "alternativas": ["Se elimina", "Se liquida y se abona a la cuenta individual", "Se traspasa a la PGU", "Se devuelve como herencia"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se liquida y se abona a la cuenta individual"
+  },
+  {
+    "id": 54,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la PGU?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 55,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la pensión de sobrevivencia de sus beneficiarios?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 56,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la cobertura de salud?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 57,
+    "pregunta": "El afiliado que se acoge a pensión de vejez anticipada debe tener un capital suficiente para financiar una pensión igual o superior a:",
+    "alternativas": [
+      "70% del promedio de remuneraciones imponibles de los últimos 120 meses y 12 UF",
+      "60% del promedio de remuneraciones imponibles de los últimos 120 meses y 10 UF",
+      "80% del promedio de remuneraciones imponibles de los últimos 120 meses y 15 UF",
+      "100% del promedio de remuneraciones imponibles de los últimos 120 meses y 20 UF"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "70% del promedio de remuneraciones imponibles de los últimos 120 meses y 12 UF"
+  },
+  {
+    "id": 58,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad debe cumplir:",
+    "alternativas": [
+      "65 años los hombres y 60 años las mujeres",
+      "65 años los hombres y 65 años las mujeres",
+      "60 años los hombres y 60 años las mujeres",
+      "70 años los hombres y 65 años las mujeres"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "65 años los hombres y 60 años las mujeres"
+  },
+  {
+    "id": 59,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿desde cuándo se devenga la pensión?",
+    "alternativas": [
+      "Desde la fecha en que cumplió la edad legal",
+      "Desde la fecha en que suscribió la solicitud de pensión",
+      "Desde la fecha de emisión del certificado de saldo",
+      "Desde la fecha de cierre del certificado de saldo"
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Desde la fecha en que suscribió la solicitud de pensión"
+  },
+  {
+  "id": 60,
+  "pregunta": "El afiliado que se acoge a pensión de vejez anticipada, ¿qué ocurre si no cumple los requisitos de capital suficiente?",
+  "alternativas": [
+    "No puede pensionarse anticipadamente",
+    "Puede pensionarse con PGU",
+    "Puede pensionarse con retiro programado",
+    "Puede pensionarse con renta vitalicia"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "No puede pensionarse anticipadamente"
+},
+
+  {
+    "id": 61,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con el Bono de Reconocimiento?",
+    "alternativas": ["Se elimina", "Se liquida y se abona a la cuenta individual", "Se traspasa a la PGU", "Se devuelve como herencia"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se liquida y se abona a la cuenta individual"
+  },
+  {
+    "id": 62,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la PGU?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 63,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la pensión de sobrevivencia de sus beneficiarios?",
+    "alternativas": ["Se suspende", "Se mantiene si cumplen requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumplen requisitos"
+  },
+  {
+    "id": 64,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura de salud?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 65,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con sus cotizaciones obligatorias?",
+    "alternativas": ["Se devuelven como herencia", "Se destinan a financiar la pensión", "Se traspasan a la cuenta de ahorro voluntario", "Se eliminan"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se destinan a financiar la pensión"
+  },
+  {
+    "id": 66,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con el seguro de invalidez y sobrevivencia?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 67,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura del seguro de cesantía?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 68,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura del seguro de salud?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 69,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura del seguro de invalidez?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 70,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura del seguro de sobrevivencia?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 71,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con el Bono de Reconocimiento?",
+    "alternativas": ["Se elimina", "Se liquida y se abona a la cuenta individual", "Se traspasa a la PGU", "Se devuelve como herencia"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se liquida y se abona a la cuenta individual"
+  },
+  {
+    "id": 72,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la PGU?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 73,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la pensión de sobrevivencia de sus beneficiarios?",
+    "alternativas": ["Se suspende", "Se mantiene si cumplen requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumplen requisitos"
+  },
+  {
+    "id": 74,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura de salud?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 75,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con sus cotizaciones obligatorias?",
+    "alternativas": ["Se devuelven como herencia", "Se destinan a financiar la pensión", "Se traspasan a la cuenta de ahorro voluntario", "Se eliminan"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se destinan a financiar la pensión"
+  },
+  {
+    "id": 76,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con el seguro de invalidez y sobrevivencia?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 77,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura del seguro de cesantía?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 78,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura del seguro de salud?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 79,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura del seguro de invalidez?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 80,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura del seguro de sobrevivencia?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+
+  {
+    "id": 81,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con el Bono de Reconocimiento?",
+    "alternativas": ["Se elimina", "Se liquida y se abona a la cuenta individual", "Se traspasa a la PGU", "Se devuelve como herencia"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se liquida y se abona a la cuenta individual"
+  },
+  {
+    "id": 82,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la PGU?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 83,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la pensión de sobrevivencia de sus beneficiarios?",
+    "alternativas": ["Se suspende", "Se mantiene si cumplen requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumplen requisitos"
+  },
+  {
+    "id": 84,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura de salud?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 85,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con sus cotizaciones obligatorias?",
+    "alternativas": ["Se devuelven como herencia", "Se destinan a financiar la pensión", "Se traspasan a la cuenta de ahorro voluntario", "Se eliminan"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se destinan a financiar la pensión"
+  },
+  {
+    "id": 86,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con el seguro de invalidez y sobrevivencia?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 87,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura del seguro de cesantía?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 88,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura del seguro de salud?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 89,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura del seguro de invalidez?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 90,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura del seguro de sobrevivencia?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 91,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con el Bono de Reconocimiento?",
+    "alternativas": ["Se elimina", "Se liquida y se abona a la cuenta individual", "Se traspasa a la PGU", "Se devuelve como herencia"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se liquida y se abona a la cuenta individual"
+  },
+  {
+    "id": 92,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la PGU?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 93,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la pensión de sobrevivencia de sus beneficiarios?",
+    "alternativas": ["Se suspende", "Se mantiene si cumplen requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumplen requisitos"
+  },
+  {
+    "id": 94,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura de salud?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 95,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con sus cotizaciones obligatorias?",
+    "alternativas": ["Se devuelven como herencia", "Se destinan a financiar la pensión", "Se traspasan a la cuenta de ahorro voluntario", "Se eliminan"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se destinan a financiar la pensión"
+  },
+  {
+    "id": 96,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con el seguro de invalidez y sobrevivencia?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 97,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura del seguro de cesantía?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 98,
+    "pregunta": "El afiliado que se acoge a pensión de vejez edad, ¿qué ocurre con la cobertura del seguro de salud?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 99,
+    "pregunta": "¿Quién certifica la condición de enfermo terminal (PAET)?",
+    "alternativas": [
+      "El Consejo Médico de la Superintendencia de Pensiones",
+      "La Comisión Médica Central",
+      "La Comisión Médica Regional",
+      "La AFP donde registra afiliación"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "El Consejo Médico de la Superintendencia de Pensiones"
+  },
+  {
+  "id": 100,
+  "pregunta": "En el caso de un afiliado no cotizante cubierto por el seguro de invalidez y sobrevivencia, certificado como enfermo terminal (PAET), la pensión de referencia corresponderá al:",
+  "alternativas": [
+    "70% del Retiro Programado",
+    "70% del Ingreso Base",
+    "100% del Retiro Programado",
+    "100% del Ingreso Base"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "70% del Ingreso Base"
+},
+
+  {
+    "id": 101,
+    "pregunta": "En el caso de un afiliado no cotizante cubierto por el seguro de invalidez y sobrevivencia, certificado como enfermo terminal (PAET), la pensión de referencia corresponderá al:",
+    "alternativas": ["70% del Retiro Programado", "70% del Ingreso Base", "100% del Retiro Programado", "100% del Ingreso Base"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "70% del Ingreso Base"
+  },
+  {
+    "id": 102,
+    "pregunta": "La certificación de la condición de enfermo terminal (PAET) será realizada por:",
+    "alternativas": [
+      "Consejo Médico de la Superintendencia de Pensiones",
+      "Comisión Médica Central",
+      "Comisión Médica Regional",
+      "AFP donde registra afiliación"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Consejo Médico de la Superintendencia de Pensiones"
+  },
+  {
+    "id": 103,
+    "pregunta": "El valor de la cuota de cada Fondo de Pensiones se determina:",
+    "alternativas": [
+      "Dividiendo el valor total del activo del fondo por el número neto de cuotas emitidas",
+      "Multiplicando el valor total del pasivo del fondo por el número parcial de cuotas emitidas",
+      "Sumando todas las cuotas emitidas y multiplicándolas por el valor cuota del cierre del mismo día",
+      "Dividiendo el valor total del activo del fondo por el valor de la cuota del día anterior"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Dividiendo el valor total del activo del fondo por el número neto de cuotas emitidas"
+  },
+  {
+    "id": 104,
+    "pregunta": "La comisión por administración de Ahorro Previsional Voluntario corresponde a:",
+    "alternativas": ["Un porcentaje sobre el saldo administrado", "Una suma fija por acreditación", "Una suma fija mensual", "Un porcentaje por acreditación"],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Un porcentaje sobre el saldo administrado"
+  },
+  {
+    "id": 105,
+    "pregunta": "El régimen general de tributación del APV tiene como objetivo:",
+    "alternativas": [
+      "Determinar la rentabilidad real, positiva o negativa, obtenida por el afiliado en un año calendario",
+      "Calcular el porcentaje afecto a tributación de los retiros del APV efectuados en el año",
+      "Determinar la rentabilidad real de cada depósito efectuado en la Cuenta de Ahorro Voluntario",
+      "Determinar la rentabilidad nominal de los retiros de la Cuenta de Ahorro Voluntario"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Determinar la rentabilidad real, positiva o negativa, obtenida por el afiliado en un año calendario"
+  },
+  {
+    "id": 106,
+    "pregunta": "El Bono de Reconocimiento se solicita en:",
+    "alternativas": ["AFP", "Superintendencia de Pensiones", "Instituto de Previsión Social (IPS)", "Ministerio de Hacienda"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Instituto de Previsión Social (IPS)"
+  },
+  {
+    "id": 107,
+    "pregunta": "El Bono de Reconocimiento se paga en:",
+    "alternativas": [
+      "Cuenta de capitalización individual del afiliado",
+      "Cuenta corriente del afiliado",
+      "Cuenta de ahorro voluntario del afiliado",
+      "Cuenta de salud del afiliado"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Cuenta de capitalización individual del afiliado"
+  },
+  {
+    "id": 108,
+    "pregunta": "El Bono de Reconocimiento se reajusta:",
+    "alternativas": ["Según la variación del IPC", "Según la variación de la UF", "Según la variación del dólar", "Según la variación de las remuneraciones imponibles"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Según la variación de la UF"
+  },
+  {
+    "id": 109,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez total recibe como pensión:",
+    "alternativas": ["50% del ingreso base", "60% del ingreso base", "70% del ingreso base", "100% del ingreso base"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "70% del ingreso base"
+  },
+  {
+    "id": 110,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez parcial recibe como pensión:",
+    "alternativas": ["25% del ingreso base", "40% del ingreso base", "50% del ingreso base", "60% del ingreso base"],
+    "respuestaLetra": "d",
+    "respuestaTexto": "60% del ingreso base"
+  },
+  {
+    "id": 111,
+    "pregunta": "¿Cuál es el plazo máximo que tiene la AFP para remitir a la Comisión Médica la solicitud de pensión de invalidez presentada por el afiliado?",
+    "alternativas": ["2 días hábiles", "5 días hábiles", "10 días hábiles", "15 días hábiles"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "5 días hábiles"
+  },
+  {
+    "id": 112,
+    "pregunta": "La pensión de invalidez parcial en el primer dictamen es:",
+    "alternativas": ["Transitoria por un año", "Transitoria por dos años", "Transitoria por tres años", "Transitoria por cuatro años"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Transitoria por tres años"
+  },
+  {
+    "id": 113,
+    "pregunta": "El afiliado declarado inválido parcial en primer dictamen, ¿qué porcentaje de ingreso base recibe?",
+    "alternativas": ["50%", "60%", "70%", "100%"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "60%"
+  },
+  {
+    "id": 114,
+    "pregunta": "El afiliado declarado inválido total en primer dictamen, ¿qué porcentaje de ingreso base recibe?",
+    "alternativas": ["50%", "60%", "70%", "100%"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "70%"
+  },
+  {
+    "id": 115,
+    "pregunta": "El afiliado declarado inválido parcial en segundo dictamen, ¿qué porcentaje de ingreso base recibe?",
+    "alternativas": ["25%", "40%", "50%", "60%"],
+    "respuestaLetra": "d",
+    "respuestaTexto": "60%"
+  },
+  {
+    "id": 116,
+    "pregunta": "El afiliado declarado inválido total en segundo dictamen, ¿qué porcentaje de ingreso base recibe?",
+    "alternativas": ["50%", "60%", "70%", "100%"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "70%"
+  },
+  {
+    "id": 117,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué beneficio adicional recibe?",
+    "alternativas": ["Bono de Reconocimiento", "Cobertura del seguro de invalidez y sobrevivencia", "PGU automática", "Subsidio de cesantía"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Cobertura del seguro de invalidez y sobrevivencia"
+  },
+  {
+    "id": 118,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con sus cotizaciones obligatorias?",
+    "alternativas": ["Se devuelven como herencia", "Se traspasan a la cuenta de ahorro voluntario", "Se destinan a financiar la pensión", "Se eliminan"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se destinan a financiar la pensión"
+  },
+  {
+    "id": 119,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con el Bono de Reconocimiento?",
+    "alternativas": ["Se elimina", "Se liquida y se abona a la cuenta individual", "Se traspasa a la PGU", "Se devuelve como herencia"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se liquida y se abona a la cuenta individual"
+  },
+  {
+    "id": 120,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la PGU?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+
+  {
+    "id": 121,
+    "pregunta": "Para pensión de vejez anticipada, el afiliado debe financiar una pensión igual o superior a:",
+    "alternativas": [
+      "70% del promedio de remuneraciones imponibles de los últimos 120 meses y 12 UF",
+      "60% del promedio de remuneraciones imponibles de los últimos 120 meses y 10 UF",
+      "80% del promedio de remuneraciones imponibles de los últimos 120 meses y 15 UF",
+      "100% del promedio de remuneraciones imponibles de los últimos 120 meses y 20 UF"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "70% del promedio de remuneraciones imponibles de los últimos 120 meses y 12 UF"
+  },
+  {
+    "id": 122,
+    "pregunta": "Edad legal para pensión de vejez:",
+    "alternativas": ["65 años hombres y 60 años mujeres", "65 años hombres y 65 años mujeres", "60 años hombres y 60 años mujeres", "70 años hombres y 65 años mujeres"],
+    "respuestaLetra": "a",
+    "respuestaTexto": "65 años hombres y 60 años mujeres"
+  },
+  {
+    "id": 123,
+    "pregunta": "¿Qué organismo certifica la condición de invalidez de un afiliado?",
+    "alternativas": ["Comisión Médica Regional", "Comisión Médica Central", "Consejo Médico de la Superintendencia de Pensiones", "La AFP"],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Comisión Médica Regional"
+  },
+  {
+    "id": 124,
+    "pregunta": "¿Qué organismo revisa los reclamos contra dictámenes de invalidez?",
+    "alternativas": ["Comisión Médica Regional", "Comisión Médica Central", "Consejo Médico de la Superintendencia de Pensiones", "La AFP"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Comisión Médica Central"
+  },
+  {
+    "id": 125,
+    "pregunta": "La PGU es otorgada por:",
+    "alternativas": ["Instituto de Previsión Social (IPS)", "AFP", "Superintendencia de Pensiones", "Ministerio de Hacienda"],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Instituto de Previsión Social (IPS)"
+  },
+  {
+    "id": 126,
+    "pregunta": "La PGU se financia con:",
+    "alternativas": ["Cotizaciones obligatorias", "Aportes fiscales", "Aportes voluntarios", "Bonos de reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Aportes fiscales"
+  },
+  {
+    "id": 127,
+    "pregunta": "La PGU se paga mensualmente en:",
+    "alternativas": ["Cuenta corriente del afiliado", "Cuenta de capitalización individual", "Instituto de Previsión Social (IPS)", "Caja de Compensación"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Instituto de Previsión Social (IPS)"
+  },
+  {
+    "id": 128,
+    "pregunta": "El afiliado que se acoge a pensión de vejez anticipada, ¿qué ocurre si no cumple los requisitos?",
+    "alternativas": ["No puede pensionarse anticipadamente", "Puede pensionarse con PGU", "Puede pensionarse con retiro programado", "Puede pensionarse con renta vitalicia"],
+    "respuestaLetra": "a",
+    "respuestaTexto": "No puede pensionarse anticipadamente"
+  },
+  {
+    "id": 129,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la PGU?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 130,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la pensión de sobrevivencia de sus beneficiarios?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 131,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la cobertura de salud?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 132,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con sus cotizaciones obligatorias?",
+    "alternativas": ["Se devuelven como herencia", "Se destinan a financiar la pensión", "Se traspasan a la cuenta de ahorro voluntario", "Se eliminan"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se destinan a financiar la pensión"
+  },
+  {
+    "id": 133,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con el seguro de invalidez y sobrevivencia?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 134,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la cobertura del seguro de cesantía?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 135,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la cobertura del seguro de salud?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 136,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la cobertura del seguro de invalidez?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 137,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la cobertura del seguro de sobrevivencia?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 138,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con el Bono de Reconocimiento?",
+    "alternativas": ["Se elimina", "Se liquida y se abona a la cuenta individual", "Se traspasa a la PGU", "Se devuelve como herencia"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se liquida y se abona a la cuenta individual"
+  },
+  {
+    "id": 139,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la PGU?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 140,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la pensión de sobrevivencia de sus beneficiarios?",
+    "alternativas": ["Se suspende", "Se mantiene si cumplen requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumplen requisitos"
+  },
+    
+  {
+    "id": 141,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la cobertura de salud?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 142,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con sus cotizaciones obligatorias?",
+    "alternativas": ["Se devuelven como herencia", "Se destinan a financiar la pensión", "Se traspasan a la cuenta de ahorro voluntario", "Se eliminan"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se destinan a financiar la pensión"
+  },
+  {
+    "id": 143,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con el seguro de invalidez y sobrevivencia?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 144,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la cobertura del seguro de cesantía?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 145,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la cobertura del seguro de salud?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 146,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la cobertura del seguro de invalidez?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 147,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la cobertura del seguro de sobrevivencia?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 148,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con el Bono de Reconocimiento?",
+    "alternativas": ["Se elimina", "Se liquida y se abona a la cuenta individual", "Se traspasa a la PGU", "Se devuelve como herencia"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se liquida y se abona a la cuenta individual"
+  },
+  {
+    "id": 149,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la PGU?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 150,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la pensión de sobrevivencia de sus beneficiarios?",
+    "alternativas": ["Se suspende", "Se mantiene si cumplen requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumplen requisitos"
+  },
+  {
+    "id": 151,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la cobertura de salud?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 152,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con sus cotizaciones obligatorias?",
+    "alternativas": ["Se devuelven como herencia", "Se destinan a financiar la pensión", "Se traspasan a la cuenta de ahorro voluntario", "Se eliminan"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se destinan a financiar la pensión"
+  },
+  {
+    "id": 153,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con el seguro de invalidez y sobrevivencia?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 154,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la cobertura del seguro de cesantía?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 155,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la cobertura del seguro de salud?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 156,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la cobertura del seguro de invalidez?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 157,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la cobertura del seguro de sobrevivencia?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se elimina"
+  },
+  {
+    "id": 158,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con el Bono de Reconocimiento?",
+    "alternativas": ["Se elimina", "Se liquida y se abona a la cuenta individual", "Se traspasa a la PGU", "Se devuelve como herencia"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se liquida y se abona a la cuenta individual"
+  },
+  {
+    "id": 159,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la PGU?",
+    "alternativas": ["Se suspende", "Se mantiene si cumple requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumple requisitos"
+  },
+  {
+    "id": 160,
+    "pregunta": "El afiliado que se acoge a pensión de invalidez, ¿qué ocurre con la pensión de sobrevivencia de sus beneficiarios?",
+    "alternativas": ["Se suspende", "Se mantiene si cumplen requisitos", "Se elimina", "Se reemplaza por el Bono de Reconocimiento"],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Se mantiene si cumplen requisitos"
+  },
+  {
+    "id": 161,
+    "pregunta": "El aumento del número de cuotas en un Fondo de Pensiones significa:",
+    "alternativas": [
+      "Que hubo aumento de la Rentabilidad.",
+      "Que hubo egresos.",
+      "Incremento del Capital de la AFP.",
+      "Que hubo ingresos."
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "Que hubo ingresos"
+  },
+  {
+    "id": 162,
+    "pregunta": "Si un trabajador desea efectuar cotizaciones voluntarias en una AFP distinta a la cual está afiliado, debe completar:",
+    "alternativas": [
+      "Una Orden de Traspaso (OTE) hacía la AFP de su elección indicando que desea efectuar cotizaciones voluntarias.",
+      "Una Orden de Traspaso (OTE) en conjunto con el formulario Selección de Alternativas de Ahorro Previsional Voluntario en la AFP de su elección.",
+      "El formulario Selección de Alternativas de Ahorro Previsional Voluntario en la AFP de su elección.",
+      "El formulario Convenio de Depósitos Voluntarios en la AFP de su elección."
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "El formulario Selección de Alternativas de Ahorro Previsional Voluntario en la AFP de su elección"
+  },
+  {
+    "id": 163,
+    "pregunta": "¿Cuál es el objeto exclusivo de las AFP?",
+    "alternativas": [
+      "Sólo I y II.",
+      "Sólo I y III.",
+      "Sólo II y III.",
+      "I, II y III."
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Sólo I y II"
+  },
+  {
+    "id": 164,
+    "pregunta": "¿Se pueden retirar los Depósitos Convenidos como Excedente de Libre Disposición?",
+    "alternativas": [
+      "Sólo si han sido enterados antes del 7 de noviembre de 2001.",
+      "Sólo si registran una antigüedad de a lo menos 48 meses.",
+      "Sí, cumpliendo los requisitos exigidos.",
+      "No, bajo ninguna circunstancia."
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Sí, cumpliendo los requisitos exigidos"
+  },
+  {
+    "id": 165,
+    "pregunta": "Al momento que un trabajador efectúa un retiro de Cotización Voluntaria o Depósito de Ahorro Previsional Voluntario acogido a la letra b) del Artículo 20 L del DL 3.500, la AFP o Institución Autorizada debe retener por concepto de abono al impuesto único:",
+    "alternativas": [
+      "Un 10% del total del saldo acumulado.",
+      "Un 15% del total del saldo acumulado.",
+      "Un 15% del monto retirado.",
+      "Un 10% del monto retirado."
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Un 15% del monto retirado"
+  },
+  {
+    "id": 166,
+    "pregunta": "Las Administradoras están obligadas a emitir para sus afiliados que hayan efectuados retiros desde la Cuenta de Ahorro Voluntario, y que estén afectos al Régimen General de Tributación, un certificado necesario para efectos de impuesto en la siguiente oportunidad:",
+    "alternativas": [
+      "A más tardar el 31 de enero del año tributario respectivo.",
+      "A más tardar el 28 de febrero del año tributario respectivo.",
+      "A más tardar el 31 de marzo del año tributario respectivo.",
+      "A más tardar el 15 de abril del año tributario respectivo."
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "A más tardar el 31 de enero del año tributario respectivo"
+  },
+  {
+    "id": 167,
+    "pregunta": "La Cuenta de Capitalización Individual de Cotizaciones Obligatorias de los pensionados en Retiro Programado y/o Renta Temporal, que no cumplan con los requisitos mínimos de montos de pensión para Vejez Anticipada, debe permanecer en:",
+    "alternativas": [
+      "El Fondo de Pensiones Tipo E.",
+      "Los Fondos de Pensiones Tipo D o E.",
+      "Los Fondos de Pensiones Tipo C, D o E.",
+      "El Fondo de Pensiones Tipo B, C, D o E."
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Los Fondos de Pensiones Tipo C, D o E"
+  },
+  {
+    "id": 168,
+    "pregunta": "¿Qué entidad es la responsable de determinar la rentabilidad real, positiva o negativa, obtenida por el afiliado o el titular de sus cuentas de Ahorro Voluntario sometidas al Régimen General de Tributación?",
+    "alternativas": [
+      "La AFP Respectiva.",
+      "El Servicio de Impuestos Internos.",
+      "La Tesorería General de la República.",
+      "La Superintendencia de Pensiones."
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "La AFP Respectiva"
+  },
+  {
+    "id": 169,
+    "pregunta": "Los Depósitos Convenidos realizados por un empleador en una AFP o en una Institución Autorizada y la rentabilidad generada por ellos, pueden ser retirados:",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Sólo II y III"
+  },
+  {
+    "id": 170,
+    "pregunta": "La ley 20.255 crea la comisión de usuarios del sistema la que tiene los siguientes objetivos:",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I, II y III"
+  },
+  {
+    "id": 171,
+    "pregunta": "¿Cuál(es) de las siguientes situaciones representa el momento desde cuando se considera realizado el retiro que efectúa un afiliado desde su cuenta de ahorro voluntario?",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Sólo II y III"
+  },
+  {
+    "id": 172,
+    "pregunta": "Una Cuenta de Ahorro es bloqueada y se impide todo retiro de ella en el siguiente caso:",
+    "alternativas": [
+      "Sólo I y II.",
+      "Sólo I y III.",
+      "Sólo II ó III.",
+      "I, II y III."
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I, II y III"
+  },
+  {
+    "id": 173,
+    "pregunta": "Si previo a la materialización de un cambio de fondo, la AFP es notificada de una orden de traspaso, entonces:",
+    "alternativas": [
+      "La orden de traspaso queda sin efecto.",
+      "La orden de traspaso sigue su curso y la nueva AFP realiza el cambio de fondo.",
+      "El cambio de fondo queda sin efecto.",
+      "La AFP antigua efectúa el cambio de fondo y la orden de traspaso sigue su curso."
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "La orden de traspaso queda sin efecto"
+  },
+  {
+    "id": 174,
+    "pregunta": "El afiliado cuya cuenta de ahorro voluntario esté acogida al Régimen Tributario General estará afecto a impuesto según:",
+    "alternativas": [
+      "La rentabilidad nominal de la cuenta en el año calendario.",
+      "El monto de los retiros en el año calendario.",
+      "Los depósitos efectuados en el año calendario.",
+      "La rentabilidad real retirada en el año calendario."
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "La rentabilidad real retirada en el año calendario"
+  },
+  {
+  "id": 175,
+  "pregunta": "Aprobar o rechazar cuotas de fondos de inversión, rechazar clasificaciones hechas por otras entidades, establecer equivalencias entre clasificaciones y determinar procedimientos específicos de aprobación de instrumentos de capital es función entre otras de:",
+  "alternativas": [
+    "El Banco Central de Chile.",
+    "La Superintendencia de Pensiones.",
+    "La Comisión Clasificadora de Riesgo.",
+    "La Superintendencia de Valores y Seguros."
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "La Comisión Clasificadora de Riesgo"
+},
+
+  {
+    "id": 181,
+    "pregunta": "El contribuyente que se acoge con su APV al régimen tributario establecido en la letra a) del Artículo 20 L del DL 3.500, al girar, tiene que pagar impuesto por:",
+    "alternativas": [
+      "La rentabilidad real retirada.",
+      "El monto del retiro.",
+      "El saldo de la cuenta.",
+      "El saldo de ahorro neto."
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "La rentabilidad real retirada"
+  },
+  {
+    "id": 182,
+    "pregunta": "¿Cómo se obtiene la exención tributaria de los depósitos de ahorro previsional voluntario acogidos a la letra b del Artículo 20 L del DL 3.500, pagados directamente por el trabajador a una institución autorizada?",
+    "alternativas": [
+      "A través de la tasa que afecta a los retiros.",
+      "A través de la reliquidación del impuesto único de segunda categoría.",
+      "A través de la exención a la que se tiene derecho cuando se efectúan retiros.",
+      "A través de la devolución de impuesto cuando se efectúe el retiro total de los ahorros."
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "A través de la reliquidación del impuesto único de segunda categoría"
+  },
+  {
+    "id": 183,
+    "pregunta": "¿Qué objetivos tienen las modificaciones introducidas por la Ley 19.768 sobre APV?",
+    "alternativas": [
+      "I y II",
+      "I y III",
+      "II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I, II y III"
+  },
+  {
+    "id": 184,
+    "pregunta": "Por cada día en que tuviere déficit de Encaje, la administradora incurrirá en una:",
+    "alternativas": [
+      "Sólo I",
+      "Sólo II",
+      "Sólo III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Sólo III"
+  },
+  {
+    "id": 185,
+    "pregunta": "Las Cotizaciones Voluntarias, ¿sólo pueden ser retiradas cuando un afiliado se pensiona?",
+    "alternativas": [
+      "Sí, los únicos objetivos de las Cotizaciones Voluntarias son mejorar el monto de la pensión y/o retirarlas como Excedente de Libre Disposición, si se cumple con los requisitos para ello.",
+      "No, las Cotizaciones Voluntarias pueden ser retiradas antes de pensionarse con la sola condición que tengan una antigüedad mínima de 48 meses en la cuenta.",
+      "Sí, cuando el afiliado reciba el primer pago de pensión debe solicitar el retiro de parte o la totalidad del saldo que registre de Cotizaciones Voluntarias.",
+      "No, el afiliado puede retirar parte o la totalidad del saldo de Cotizaciones Voluntarias antes o después de pensionarse."
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "No, el afiliado puede retirar parte o la totalidad del saldo de Cotizaciones Voluntarias antes o después de pensionarse"
+  },
+  {
+    "id": 186,
+    "pregunta": "El DL 3500, en su artículo 37 señala que, en el caso de los Fondos C, D y E las administradoras serán responsables de que la rentabilidad real anualizada de los últimos 36 meses de cada uno de sus Fondos no sea menor a la que resulte inferior entre:",
+    "alternativas": [
+      "Sólo I y II.",
+      "Sólo I y III.",
+      "Sólo II y III.",
+      "I, II y III."
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Sólo I y III"
+  },
+  {
+    "id": 187,
+    "pregunta": "Las administradoras deberán mantener en sus oficinas, en un lugar de fácil acceso al público, un extracto disponible que contenga, entre otros, la siguiente información:",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I, II y III"
+  },
+  {
+    "id": 188,
+    "pregunta": "¿Qué sucede si a la fecha de notificación de una orden de traspaso se encuentra pendiente la Materialización de un 'Cambio de Fondo' suscrito por el afiliado?",
+    "alternativas": [
+      "El cambio de fondo queda sin efecto.",
+      "La orden de traspaso queda sin efecto.",
+      "La orden de traspaso sigue su curso y la AFP de origen efectúa el cambio de fondo.",
+      "La orden de traspaso sigue su curso y la AFP de destino realiza el cambio de fondo."
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "La orden de traspaso queda sin efecto"
+  },
+  {
+    "id": 189,
+    "pregunta": "¿A qué beneficios puede acceder el afiliado dependiente que se acoge con su APV al Artículo 20 L letra b, del DL 3.500?",
+    "alternativas": [
+      "Sólo I y II.",
+      "Sólo I y III.",
+      "Sólo II y III.",
+      "I, II y III."
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Sólo I y II"
+  },
+  {
+    "id": 190,
+    "pregunta": "Los siguientes hechos serán considerados una falta a la responsabilidad por parte de la administradora, debiendo esta hacerse responsable patrimonialmente en beneficio de sus afiliados:",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I, II y III"
+  },
+  {
+    "id": 191,
+    "pregunta": "Si un trabajador decide traspasarse de AFP, conjuntamente con su Cuenta de Ahorro Voluntario y ésta última ha sido bloqueada, la Administradora antigua debe:",
+    "alternativas": [
+      "Dejar pendiente el traspaso hasta el desbloqueo de la cuenta de ahorro voluntario.",
+      "Aceptar el traspaso de la Cuenta Obligatoria, pero rechazar el traspaso de la cuenta de ahorro voluntario.",
+      "Aceptar el traspaso de las Cuentas Obligatoria y Cuenta de Ahorro Voluntario.",
+      "Rechazar el traspaso de la Cuenta Obligatoria y de Ahorro Voluntario."
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Aceptar el traspaso de las Cuentas Obligatoria y Cuenta de Ahorro Voluntario"
+  },
+  {
+    "id": 192,
+    "pregunta": "¿Qué efecto tributario tienen los Depósitos Convenidos realizados a contar de enero de 2011?",
+    "alternativas": [
+      "No constituyen renta hasta UF 900 anuales",
+      "No constituyen renta hasta UF 60 anuales",
+      "No constituyen renta hasta UF 120 anuales",
+      "No constituyen renta hasta UF 90 anuales"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "No constituyen renta hasta UF 900 anuales"
+  },
+  {
+    "id": 193,
+    "pregunta": "Respecto del Fondo Autónomo de Protección Previsional (FAPP) se puede señalar lo siguiente:",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Sólo I y III"
+  },
+  {
+    "id": 194,
+    "pregunta": "Para el cálculo del Beneficio por Años Cotizados de una persona certificada como enfermo terminal, no pensionada previamente, esta persona deberá ser considerada como:",
+    "alternativas": [
+      "Inválido definitivo total con un único dictamen",
+      "Pensionado por vejez anticipada",
+      "Inválido parcial transitorio en un primer dictamen",
+      "Pensionado por vejez edad"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Inválido definitivo total con un único dictamen"
+  },
+  {
+  "id": 195,
+  "pregunta": "¿Cuáles de las siguientes afirmaciones son correctas respecto a la acreditación de cotizaciones, depósitos y aportes posteriores a una distribución de saldos?",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Sólo II y III"
+},
+ {
+    "id": 196,
+    "pregunta": "Si un afiliado fallece antes del primer día del mes en que corresponde traspasar su Cuenta Obligatoria:",
+    "alternativas": [
+      "La OTE no surtirá efecto.",
+      "La AFP de origen debe anticipar su traspaso a la AFP seleccionada con el objeto de dar curso a los beneficios previsionales que corresponda.",
+      "La OTE surtirá efecto sólo si la notificación del fallecimiento es posterior al último día del mes anterior al que corresponde traspasar la cuenta personal.",
+      "Ninguna de las anteriores."
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "La OTE no surtirá efecto"
+  },
+  {
+    "id": 197,
+    "pregunta": "Previo al pago de pensión PAET, la AFP debe:",
+    "alternativas": [
+      "Sólo I",
+      "Sólo I y II",
+      "Sólo II",
+      "I, II y III"
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Sólo II"
+  },
+  {
+    "id": 198,
+    "pregunta": "En caso de que un representante de la AFP participe de una OTE, deberá autentificarse en línea mediante:",
+    "alternativas": [
+      "Un mecanismo de identificación biométrica, debiendo además validarse su calidad de representante de ventas vigente.",
+      "Su clave única del Registro Civil.",
+      "Su código de la Superintendencia de Pensiones.",
+      "Una clave especial para estos efectos."
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Un mecanismo de identificación biométrica, debiendo además validarse su calidad de representante de ventas vigente"
+  },
+  {
+    "id": 199,
+    "pregunta": "De las cuentas personales que mantiene un trabajador en una AFP, ¿cuál de ellas se traspasa obligatoriamente por el hecho de ingresar una OTE?",
+    "alternativas": [
+      "La cuenta de capitalización individual de cotizaciones obligatorias, la cuenta de capitalización individual de afiliado voluntario y la cuenta de ahorro de indemnización.",
+      "La cuenta de capitalización individual de cotizaciones obligatorias y la cuenta de capitalización individual de depósitos convenidos.",
+      "La cuenta de capitalización individual de cotizaciones obligatorias y la cuenta de capitalización individual de cotizaciones voluntarias.",
+      "Todas las cuentas."
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "La cuenta de capitalización individual de cotizaciones obligatorias, la cuenta de capitalización individual de afiliado voluntario y la cuenta de ahorro de indemnización"
+  },
+  {
+    "id": 200,
+    "pregunta": "En caso de solicitud de pago preliminar de una pensión de sobrevivencia, corresponde efectuar el pago sólo si:",
+    "alternativas": [
+      "Hay acuerdo entre todos los beneficiarios.",
+      "El o los beneficiarios son hijos menores de 18 años de edad.",
+      "Existe saldo en la Cuenta de Capitalización Individual de Cotizaciones Obligatorias.",
+      "La cuenta no está afecta a Reclamo normativo."
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Hay acuerdo entre todos los beneficiarios"
+  },
+{
+    "id": 201,
+    "pregunta": "El monto nominal del Bono por Hijo nacido vivo corresponde a:",
+    "alternativas": [
+      "10 ingresos Mínimos vigentes a la fecha de nacimiento del hijo.",
+      "10% de 18 Ingresos Mínimos vigentes a la fecha de nacimiento del hijo, a contar del 01 de julio 2009.",
+      "10% de 18 Ingresos Mínimos vigentes a la fecha en que la mujer cumple 65 años.",
+      "10% de 18 Ingresos Mínimos vigentes a la fecha en que la mujer cumple 60 años."
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "10% de 18 Ingresos Mínimos vigentes a la fecha de nacimiento del hijo, a contar del 01 de julio 2009"
+  },
+  {
+    "id": 202,
+    "pregunta": "El Fondo Autónomo de Protección Previsional (FAPP) estará constituido, entre otros, por:",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Sólo I y II"
+  },
+  {
+    "id": 203,
+    "pregunta": "¿Es necesario acogerse a pensión para hacer efectivo el Bono por Hijo Nacido Vivo?",
+    "alternativas": [
+      "I y II",
+      "I y III",
+      "II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "I y III"
+  },
+  {
+    "id": 204,
+    "pregunta": "Son causales de suspensión del beneficio de la pensión garantizada universal (PGU), entre otras:",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo II y III",
+      "Sólo I y III",
+      "I y II y III"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Sólo I y II"
+  },
+  {
+    "id": 205,
+    "pregunta": "¿Cuál de las siguientes situaciones NO es causal de nulidad de una OTE?",
+    "alternativas": [
+      "El trabajador está percibiendo subsidio por incapacidad laboral.",
+      "El trabajador no se encuentra afiliado.",
+      "La cuenta personal está en trámite de traspaso.",
+      "El trabajador registra saldo cero en la Cuenta Obligatoria."
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "El trabajador está percibiendo subsidio por incapacidad laboral"
+  },
+  {
+    "id": 206,
+    "pregunta": "¿Qué prestaciones otorga el Seguro Social Previsional (SSP)?",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Sólo I y II"
+  },
+  {
+    "id": 207,
+    "pregunta": "Indique cuál o cuáles de las siguientes afirmaciones respecto de la reforma previsional (Ley N°21.735) son correctas:",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I, II y III"
+  },
+  {
+    "id": 208,
+    "pregunta": "Los grados de invalidez que establece el DL 3.500 son:",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Sólo II y III"
+  },
+  {
+    "id": 209,
+    "pregunta": "El Saldo de Reserva del capital necesario de un enfermo terminal (PAET), es utilizado para efectuar:",
+    "alternativas": [
+      "Sólo I",
+      "Sólo II",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Sólo II y III"
+  },
+  {
+    "id": 210,
+    "pregunta": "¿Qué formularios se pueden suscribir simultáneamente con una Orden de Traspaso?",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Sólo II y III"
+  },
+  {
+    "id": 211,
+    "pregunta": "Los beneficios otorgados por la pensión garantizada universal de vejez (PGU), deben recalcularse cuando:",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I, II y III"
+  },
+  {
+    "id": 212,
+    "pregunta": "¿Cuál es el objetivo del Fondo Autónomo de Protección Previsional (FAPP)?",
+    "alternativas": [
+      "Recaudar las cotizaciones que se destinan a las cuentas individuales",
+      "Financiar las prestaciones y beneficios del Decreto Ley 3.500",
+      "Financiar las prestaciones que debe otorgar el Seguro Social Previsional (SSP)",
+      "Financiar la Pensión Garantizada Universal (PGU)"
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Financiar las prestaciones que debe otorgar el Seguro Social Previsional (SSP)"
+  },
+  {
+    "id": 213,
+    "pregunta": "Los mecanismos de autentificación no requerirán de enrolamiento previo en la Administradora y deberán:",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I, II y III"
+  },
+  {
+    "id": 214,
+    "pregunta": "¿Quiénes pueden percibir el Bono por Hijo Nacido Vivo?",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Sólo I y II"
+  },
+  {
+    "id": 215,
+    "pregunta": "¿Cuál es la pensión de referencia del cónyuge con hijos con derecho a pensión?",
+    "alternativas": [
+      "43% de la pensión de referencia del causante.",
+      "50% de la pensión de referencia del causante.",
+      "60% de la pensión de referencia del causante.",
+      "36% de la pensión de referencia del causante."
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "50% de la pensión de referencia del causante"
+  },
+  {
+    "id": 216,
+    "pregunta": "La pensión garantizada universal (PGU) se extingue en los siguientes casos:",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I, II y III"
+  },
+  {
+    "id": 217,
+    "pregunta": "Si un afiliado se pensiona bajo la modalidad Retiro Programado, determinándose una pensión mensual durante el primer año de UF 42, ¿puede optar por retirar una suma inferior?",
+    "alternativas": [
+      "Sí, sin límite alguno, manifestando por escrito su opción al momento de llenar la solicitud de pensión o en forma posterior.",
+      "Sí, dentro del monto legal, manifestando por escrito su opción al momento de llenar la solicitud de pensión o en forma posterior.",
+      "No, el monto determinado originalmente sólo podrá verse modificado anualmente en razón a variables tales como ingresos o egresos de fondos.",
+      "No, el monto determinado originalmente sólo podrá verse modificado a un monto inferior cuando el afiliado retire su Excedente de Libre Disposición."
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Sí, dentro del monto legal, manifestando por escrito su opción al momento de llenar la solicitud de pensión o en forma posterior"
+  },
+ {
+    "id": 221,
+    "pregunta": "¿De qué manera se expresa y en qué oportunidad se paga el monto del Beneficio por Años Cotizados?",
+    "alternativas": [
+      "En cuotas del Fondo de Pensiones y pagado mensualmente en su equivalente en pesos, en la misma fecha que la pensión de vejez o invalidez",
+      "En unidades de fomento (UF) y pagado mensualmente en su equivalente en pesos, en la misma fecha que la pensión de vejez o invalidez",
+      "En unidades de fomento (UF) y pagado anualmente en su equivalente en pesos, en la misma fecha que la pensión de vejez o invalidez",
+      "En unidades de fomento (UF) y pagado mensualmente en su equivalente en pesos, dentro de los primeros 5 días del mes."
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "En unidades de fomento (UF) y pagado mensualmente en su equivalente en pesos, en la misma fecha que la pensión de vejez o invalidez"
+  },
+  {
+    "id": 222,
+    "pregunta": "¿Qué ocurre si una mujer se pensiona por vejez anticipada (sin trabajo pesado)?",
+    "alternativas": [
+      "Recibe PGU inmediatamente",
+      "No tiene derecho a recibir la Compensación por Expectativa de Vida",
+      "No tiene derecho a recibir el Beneficio por Años Cotizados",
+      "No se devuelve la Cotización con Rentabilidad Protegida"
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "No tiene derecho a recibir la Compensación por Expectativa de Vida"
+  },
+  {
+    "id": 223,
+    "pregunta": "Para efectos del recálculo de la anualidad de las pensiones por retiro programado o renta temporal se debe considerar:",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I, II y III"
+  },
+  {
+    "id": 224,
+    "pregunta": "La Administradora podrá implementar procedimientos de venta remota asistida por un representante de la AFP, éstos deberán considerar entre otros:",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Sólo II y III"
+  },
+  {
+    "id": 225,
+    "pregunta": "¿Cuáles de los siguientes métodos pueden ser implementados por las AFPs como mecanismos de autentificación remota asistida para solicitar en línea el traspaso electrónico (OTE)?",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Sólo II y III"
+  },
+  {
+    "id": 226,
+    "pregunta": "El Estado garantiza las pensiones de Rentas Vitalicias a través de la Garantía Estatal, cuando estas sean superiores a la pensión garantizada universal. ¿Cuál es el porcentaje que cubre la Garantía del Estado?",
+    "alternativas": [
+      "100% de la PGU con tope de 60 UF.",
+      "La suma entre la PGU y el 75% de la diferencia entre la Renta Vitalicia contratada y la PGU, con tope de 45 UF.",
+      "100% del exceso por sobre la PGU con tope de 45 UF.",
+      "La suma entre la PGU y el 75% de la diferencia entre la Renta Vitalicia contratada y la PGU, con tope de 60 UF."
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "La suma entre la PGU y el 75% de la diferencia entre la Renta Vitalicia contratada y la PGU, con tope de 45 UF"
+  },
+  {
+    "id": 227,
+    "pregunta": "¿Qué ocurre con el Bono por Hijo Nacido Vivo ante el fallecimiento de la beneficiaria?",
+    "alternativas": [
+      "Sólo I y II.",
+      "Sólo I y III.",
+      "Sólo II y III.",
+      "I, II y III."
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I, II y III"
+  },
+  {
+    "id": 228,
+    "pregunta": "Un afiliado en trámite de pensión de vejez edad que recepciona su certificado de saldo, ¿puede seleccionar la modalidad de pensión renta vitalicia inmediata?",
+    "alternativas": [
+      "Sí, siempre que la renta vitalicia sea al menos igual al 70% del promedio de las rentas percibidas en los últimos 10 años.",
+      "Sí, siempre y cuando la Renta Vitalicia contratada sea igual o superior a UF 2.",
+      "No, dado que debe mantenerse en retiro programado al menos 6 meses.",
+      "Sí, sin importar el monto de la pensión."
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Sí, siempre y cuando la Renta Vitalicia contratada sea igual o superior a UF 2"
+  },
+  {
+    "id": 229,
+    "pregunta": "La pensión de referencia de los siguientes causantes activos equivale al 70% del ingreso base:",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Sólo I y II"
+  },
+  {
+    "id": 230,
+    "pregunta": "¿Qué rentabilidad se aplica a la bonificación por hijo nacido vivo de las mujeres que sean madres con posterioridad al 01 de Julio 2009?",
+    "alternativas": [
+      "La rentabilidad nominal anual promedio de los Fondos tipo E.",
+      "La rentabilidad nominal anual promedio de todos los Fondos tipo C.",
+      "La rentabilidad del Fondo de Pensiones de la Cuenta de Capitalización Individual de afiliado voluntario.",
+      "La rentabilidad real anual promedio de los Fondos tipo C."
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "La rentabilidad nominal anual promedio de todos los Fondos tipo C"
+  },
+  {
+    "id": 231,
+    "pregunta": "El abono de cotizaciones y depósitos posteriores a una distribución de saldos, se debe efectuar:",
+    "alternativas": [
+      "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio.",
+      "En el Fondo de Pensiones que tenga mayor saldo en pesos al efectuar la operación.",
+      "En el Fondo de Pensiones de menor riesgo relativo si los saldos son similares.",
+      "Ninguna de las anteriores."
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio"
+  },
+  {
+    "id": 232,
+    "pregunta": "Los hijos, para ser beneficiarios de Pensión de Sobrevivencia, deben ser solteros y cumplir uno de los siguientes requisitos:",
+    "alternativas": [
+      "Sólo I o II.",
+      "Sólo I o III.",
+      "Sólo II o III.",
+      "I o II o III."
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I o II o III"
+  },
+  {
+    "id": 233,
+    "pregunta": "El Fondo Autónomo de Protección Previsional (FAPP) tendrá un patrimonio independiente y separado del patrimonio del Administrador. ¿Qué afirmaciones son correctas?",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Sólo I y III"
+  },
+  {
+    "id": 234,
+    "pregunta": "Para el cálculo del Beneficio por Años Cotizados de una persona certificada como enfermo terminal, no pensionada previamente, esta persona deberá ser considerada como:",
+    "alternativas": [
+      "Inválido definitivo total con un único dictamen",
+      "Pensionado por vejez anticipada",
+      "Inválido parcial transitorio en un primer dictamen",
+      "Pensionado por vejez edad"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Inválido definitivo total con un único dictamen"
+  },
+{
+  "id": 235,
+  "pregunta": "En caso de solicitud de pago preliminar de una pensión de sobrevivencia, corresponde efectuar el pago sólo si:",
+  "alternativas": [
+    "Hay acuerdo entre todos los beneficiarios.",
+    "El o los beneficiarios son hijos menores de 18 años de edad.",
+    "Existe saldo en la Cuenta de Capitalización Individual de Cotizaciones Obligatorias.",
+    "La cuenta no está afecta a Reclamo normativo."
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Hay acuerdo entre todos los beneficiarios"
+},
+ {
+    "id": 236,
+    "pregunta": "¿Qué ocurre con el Bono por Hijo Nacido Vivo ante el fallecimiento de la beneficiaria?",
+    "alternativas": [
+      "Sólo I y II.",
+      "Sólo I y III.",
+      "Sólo II y III.",
+      "I, II y III."
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I, II y III"
+  },
+  {
+    "id": 237,
+    "pregunta": "Un afiliado en trámite de pensión de vejez edad que recepciona su certificado de saldo, ¿puede seleccionar la modalidad de pensión renta vitalicia inmediata?",
+    "alternativas": [
+      "Sí, siempre que la renta vitalicia sea al menos igual al 70% del promedio de las rentas percibidas en los últimos 10 años.",
+      "Sí, siempre y cuando la Renta Vitalicia contratada sea igual o superior a UF 2.",
+      "No, dado que debe mantenerse en retiro programado al menos 6 meses.",
+      "Sí, sin importar el monto de la pensión."
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Sí, siempre y cuando la Renta Vitalicia contratada sea igual o superior a UF 2"
+  },
+  {
+    "id": 238,
+    "pregunta": "La pensión de referencia de los siguientes causantes activos equivale al 70% del ingreso base:",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Sólo I y II"
+  },
+  {
+    "id": 239,
+    "pregunta": "¿Qué rentabilidad se aplica a la bonificación por hijo nacido vivo de las mujeres que sean madres con posterioridad al 01 de Julio 2009?",
+    "alternativas": [
+      "La rentabilidad nominal anual promedio de los Fondos tipo E.",
+      "La rentabilidad nominal anual promedio de todos los Fondos tipo C.",
+      "La rentabilidad del Fondo de Pensiones de la Cuenta de Capitalización Individual de afiliado voluntario.",
+      "La rentabilidad real anual promedio de los Fondos tipo C."
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "La rentabilidad nominal anual promedio de todos los Fondos tipo C"
+  },
+  {
+    "id": 240,
+    "pregunta": "El abono de cotizaciones y depósitos posteriores a una distribución de saldos, se debe efectuar:",
+    "alternativas": [
+      "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio.",
+      "En el Fondo de Pensiones que tenga mayor saldo en pesos al efectuar la operación.",
+      "En el Fondo de Pensiones de menor riesgo relativo si los saldos son similares.",
+      "Ninguna de las anteriores."
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio"
+  }
+
+]
