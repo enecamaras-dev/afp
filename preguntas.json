@@ -2201,7 +2201,320 @@
     ],
     "respuestaLetra": "a",
     "respuestaTexto": "Superintendencia de Seguridad Social"
+  },
+  {
+    "id": 190,
+    "pregunta": "¿Cuáles son algunos de los principales objetivos de la Reforma de Pensiones Ley 21.735?\nI. Aumentar Mejorar las pensiones de los actuales y futuros pensionados(as).\nII. Reducir las brechas de género en las pensiones.\nIII. Incrementar la competencia en el Sistema de Pensiones.",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I, II y III"
+  },
+  {
+    "id": 191,
+    "pregunta": "¿Cuál es la finalidad del Seguro Social Previsional (SSP)?",
+    "alternativas": [
+      "Competir con las AFP",
+      "Otorgar las prestaciones que establece la ley.",
+      "Financiar la Pensión Garantizada Universal (PGU)",
+      "Financiar seguros de salud"
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Otorgar las prestaciones que establece la ley."
+  },
+  {
+    "id": 192,
+    "pregunta": "De acuerdo a la ley ¿Qué prestaciones otorga el Seguro Social Previsional (SSP) únicamente a las mujeres?",
+    "alternativas": [
+      "Bono de Reconocimiento",
+      "Beneficio por Años Cotizados",
+      "Seguro de Invalidez y Sobrevivencia",
+      "Compensación por diferencia de expectativa de vida"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "Compensación por diferencia de expectativa de vida"
+  },
+  {
+    "id": 193,
+    "pregunta": "¿Qué pasa si los recursos del Fondo Autónomo de Protección Previsional (FAPP) NO son suficientes para devolver la Cotización con Rentabilidad Protegida?",
+    "alternativas": [
+      "Se reduce el monto de la devolución",
+      "Se suspende la devolución",
+      "Se activa una garantía estatal al Fondo",
+      "Ninguna de las anteriores."
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Se activa una garantía estatal al Fondo"
+  },
+  {
+    "id": 194,
+    "pregunta": "¿Cuál es el objetivo del Fondo Autónomo de Protección Previsional (FAPP)?",
+    "alternativas": [
+      "Recaudar las cotizaciones que se destinan a las cuentas individuales",
+      "Financiar las prestaciones y beneficios del Decreto Ley 3.500",
+      "Financiar las prestaciones que debe otorgar el Seguro Social Previsional (SSP)",
+      "Financiar la Pensión Garantizada Universal (PGU)"
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Financiar las prestaciones que debe otorgar el Seguro Social Previsional (SSP)"
+  },
+  {
+    "id": 195,
+    "pregunta": "¿Quién recaudará las cotizaciones que se destinan al Fondo Autónomo de Protección Previsional (FAPP) y pagará las prestaciones del Seguro Social?",
+    "alternativas": [
+      "El Fondo Autónomo de Protección Previsional (FAPP)",
+      "El Instituto de Previsión Social (IPS)",
+      "La institución privada que se haya adjudicado la licitación.",
+      "Las Administradoras de Fondos de Pensiones (AFP)"
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "El Instituto de Previsión Social (IPS)"
+  },
+  {
+    "id": 196,
+    "pregunta": "¿Quiénes están excluidos del Beneficio por Años Cotizados?",
+    "alternativas": [
+      "Pensionados por Retiro Programado",
+      "Pensionados titulares por DIPRECA o CAPREDENA",
+      "Pensionados por Renta Temporal",
+      "Pensionados por Renta Vitalicia"
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Pensionados titulares por DIPRECA o CAPREDENA"
+  },
+  {
+    "id": 197,
+    "pregunta": "¿Qué afirmaciones son correctas respecto de la Compensación por Expectativa de Vida?\nI. Para las pensionadas por vejez, el porcentaje a recibir del beneficio depende de la edad en que se pensionaron.\nII. El monto mínimo a recibir es de 0,25 Unidades de Fomento.\nIII. El beneficio se suspende si la beneficiara permanece fuera del país más de 180 días continuos o discontinuos en un año calendario.",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I, II y III"
+  },
+  {
+    "id": 198,
+    "pregunta": "El Organismo Administrador del Fondo Autónomo de Protección Previsional (FAPP) será fiscalizado por:\nI. La Superintendencia de Pensiones\nII. La Comisión para el Mercado Financiero\nIII. La Contraloría General de la República",
+    "alternativas": [
+      "Solo I",
+      "Solo III",
+      "Solo I y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Solo I y III"
+  },
+  {
+    "id": 199,
+    "pregunta": "¿Cuál de las siguientes prestaciones NO se paga con cotizaciones que se destinan al Fondo Autónomo de Protección Previsional (FAPP)?",
+    "alternativas": [
+      "Beneficio por Años Cotizados",
+      "Compensación por Mayor Expectativa de Vida de la Mujer",
+      "Pensión Garantizada Universal (PGU)",
+      "Devolución de la Cotización con Rentabilidad Protegida"
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "Pensión Garantizada Universal (PGU)"
+  },
+  {
+    "id": 200,
+    "pregunta": "Respecto del Fondo Autónomo de Protección Previsional (FAPP) se puede señalar lo siguiente:\nI. Tendrá un patrimonio independiente y separado del patrimonio del Administrador.\nII. Los bienes que lo componen podrán ser embargados en casos especiales.\nIII. La Administración del Fondo estará a cargo de este Organismo.",
+    "alternativas": [
+      "Solo I y II",
+      "Solo I y III",
+      "Solo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "Solo I y III"
+  },
+  {
+    "id": 201,
+    "pregunta": "Indique cuál o cuáles de las siguientes afirmaciones respecto de la reforma previsional (Ley N°21.735) son correctas:\nI. Se aumenta la cotización con cargo al empleador.\nII. Aumenta la PGU en forma gradual por edad.\nIII. Se reemplazan los multifondos por fondos generacionales.",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Solo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I, II y III"
+  },
+  {
+    "id": 202,
+    "pregunta": "¿Cuál o cuáles de los siguientes son requisitos para obtener la Compensación por Expectativa de Vida?\nI. Tener 65 años o más, tanto hombres como mujeres.\nII. Estar pensionada.\nIII. No estar cubierto por el Seguro de Invalidez y Sobrevivencia (SIS).",
+    "alternativas": [
+      "Solo I",
+      "Solo II",
+      "Solo III",
+      "Solo II y III"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "Solo II y III"
+  },
+  {
+    "id": 203,
+    "pregunta": "¿Qué entidad es responsable de administrar el Seguro Social Previsional (SSP)?",
+    "alternativas": [
+      "La Asociación de AFP",
+      "La Superintendencia de Pensiones",
+      "El Instituto de Previsión Social (IPS)",
+      "La Tesorería General de la República (TGR)"
+    ],
+    "respuestaLetra": "c",
+    "respuestaTexto": "El Instituto de Previsión Social (IPS)"
+  },
+  {
+    "id": 204,
+    "pregunta": "El Fondo Autónomo de Protección Previsional (FAPP) estará constituido, entre otros, por:\nI. Una parte de la cotización adicional del empleador.\nII. Un aporte anual del Estado.\nIII. Una parte de la cotización del trabajador.",
+    "alternativas": [
+      "Solo I y II",
+      "Solo I y III",
+      "Solo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Solo I y II"
+  },
+   {
+    "id": 205,
+    "pregunta": "El Bono por 'Hijo Nacido Vivo' se debe solicitar en el siguiente organismo:",
+    "alternativas": [
+      "La Superintendencia Seguridad Social",
+      "La Superintendencia de Pensiones",
+      "La AFP en que se encuentre la afiliada",
+      "El Instituto de Previsión Social (IPS)"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "El Instituto de Previsión Social (IPS)"
+  },
+  {
+    "id": 206,
+    "pregunta": "En relación al pago del Bono por hijo que aseveración (es) o son correctas:",
+    "alternativas": [
+      "Se pagará a la fecha que la mujer cumpla 60 años.",
+      "Se pagará como un bono de libre disponibilidad.",
+      "No se pagará a las mujeres que reciben PGU",
+      "Ninguna de las anteriores."
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "Ninguna de las anteriores."
+  },
+  {
+    "id": 207,
+    "pregunta": "El monto nominal del Bono por Hijo nacido vivo, genera la siguiente rentabilidad:",
+    "alternativas": [
+      "Un 4% nominal anual hasta la fecha en que la mujer cumple 60 años de edad.",
+      "Un 4% nominal anual hasta la fecha en que la mujer cumple 65 años de edad.",
+      "La rentabilidad nominal anual que registren el Fondo Tipo C hasta la fecha en que la mujer cumpla 60 años.",
+      "La rentabilidad nominal anual promedio de todos los Fondos Tipo C, hasta la fecha en que la mujer cumpla 65 años de edad."
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "La rentabilidad nominal anual promedio de todos los Fondos Tipo C, hasta la fecha en que la mujer cumpla 65 años de edad."
+  },
+  {
+    "id": 208,
+    "pregunta": "La vigencia del beneficio de Bono por hijo nacido vivo rige, para las mujeres pensionadas a contar del:\nI. 1º de Julio de 2009, con hijos nacidos con anterioridad a esa fecha.\nII. 1° de Julio de 2009, que cumplen los requisitos establecidos, tendrán derecho a la bonificación respecto de los hijos nacidos vivos o adoptados.\nIII. 1° de Julio de 2008.",
+    "alternativas": [
+      "Sólo I y II.",
+      "Sólo I y III.",
+      "Sólo II y III.",
+      "Solo III"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Sólo I y II."
+  },
+  {
+    "id": 209,
+    "pregunta": "Para tener derecho al Bono por Hijo nacido vivo se deberá cumplir lo siguiente:",
+    "alternativas": [
+      "Ser mujer y cumplir 65 años.",
+      "Haber tenido hijos que hayan nacido vivos.",
+      "Haberse pensionado desde el 1º de Julio de 2009",
+      "Todas las anteriores."
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "Todas las anteriores."
+  },
+  {
+    "id": 210,
+    "pregunta": "El monto nominal del Bono por Hijo nacido vivo corresponde a:",
+    "alternativas": [
+      "10 Ingresos Mínimos vigentes a la fecha de nacimiento del hijo.",
+      "10% de 18 Ingresos Mínimos vigentes a la fecha de nacimiento del hijo, si es posterior al 01 de julio 2009.",
+      "10% de 18 Ingresos Mínimos vigentes a la fecha en que la mujer cumple 65 años.",
+      "10% de 18 Ingresos Mínimos vigentes a la fecha en que la mujer cumple 60 años."
+    ],
+    "respuestaLetra": "b",
+    "respuestaTexto": "10% de 18 Ingresos Mínimos vigentes a la fecha de nacimiento del hijo, si es posterior al 01 de julio 2009."
+  },
+  {
+    "id": 211,
+    "pregunta": "El Bono por Hijo Nacido Vivo será pagado:\nI. Abonándose a la cuenta individual de cotizaciones obligatorias, en el caso de las mujeres afiliadas al sistema de pensiones del DL 3.500.\nII. Incrementando la PGU.\nIII. En un solo pago en el caso de las mujeres NO afiliadas al Sistema de Pensiones del DL 3.500.",
+    "alternativas": [
+      "Sólo I y II",
+      "Solo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Sólo I y II"
+  },
+  {
+    "id": 212,
+    "pregunta": "Indique cuáles de las siguientes afirmaciones respecto al Bono por Hijo Nacido Vivo, son verdaderas:\nI-. Tiene derecho tanto la madre biológica como la adoptiva.\nII-. Se otorgará a los 65 años e incrementará el monto de las pensiones, cuando corresponda.\nIII-. Tiene carácter universal ya que no discrimina por nivel socio económico",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I, II y III"
+  },
+  {
+    "id": 213,
+    "pregunta": "El Bono por hijo se pagará:\nI. A la fecha que la mujer cumpla 65 años de edad.\nII. Ingresando a la Cuenta de Capitalización Individual, respectiva.\nIII. A todas las mujeres con hijos que se pensionen a partir de julio 2009, si cumple con los requisitos.",
+    "alternativas": [
+      "Sólo I y II.",
+      "Sólo I y III.",
+      "Sólo II y III",
+      "I, II, III"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "I, II, III"
+  },
+  {
+    "id": 214,
+    "pregunta": "¿Quiénes pueden percibir el Bono por Hijo Nacido Vivo?\nI. Las mujeres afiliadas al Sistema de Pensiones del DL 3.500.\nII. Las mujeres beneficiarias de la PGU.\nIII. Las mujeres que perciban pensión de Sobrevivencia del DL 3.500.",
+    "alternativas": [
+      "Sólo I y II",
+      "Sólo I y III",
+      "Sólo II y III",
+      "I, II y III"
+    ],
+    "respuestaLetra": "a",
+    "respuestaTexto": "Sólo I y II"
+  },
+  {
+    "id": 215,
+    "pregunta": "¿En qué consiste el 'Bono por Hijo Nacido Vivo' dispuesto en la ley Nº 20.255?\nI. En un monto en pesos equivalente al 10% de 18 Ingresos Mínimos Mensuales.\nII. En un monto en UF que entrega el estado a cada mujer con hijos nacidos vivos.\nIII. En un beneficio que permite incrementar las pensiones de las mujeres, si corresponde",
+    "alternativas": [
+      "Sólo I",
+      "Sólo II",
+      "Sólo I y II",
+      "Sólo I y III"
+    ],
+    "respuestaLetra": "d",
+    "respuestaTexto": "Sólo I y III"
   }
+
 
 ]
 
