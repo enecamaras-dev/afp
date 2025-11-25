@@ -2094,6 +2094,2335 @@
     ],
     "respuestaLetra": "a",
     "respuestaTexto": "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio"
-  }
+  },
+  {
+  "id": 241,
+  "pregunta": "De acuerdo a lo establecido en el artículo 42 bis de la ley de impuesto a la renta, respecto del retiro de cotizaciones voluntarias acogidas al artículo 20 L, letra b, del DL 3500, de un afiliado hombre activo menor de 65 años de edad:",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Sólo II y III"
+},
+{
+  "id": 242,
+  "pregunta": "Para hacer uso del incentivo de carácter tributario de las cotizaciones voluntarias y/o depósitos de ahorro previsional voluntario, un trabajador puede:",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "I, II y III"
+},
+{
+  "id": 243,
+  "pregunta": "Un hombre es beneficiario de pensión de sobrevivencia, si al momento del fallecimiento de su cónyuge:",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "I, II y III"
+},
+{
+  "id": 244,
+  "pregunta": "Si un trabajador decide traspasarse de AFP, conjuntamente con su Cuenta de Ahorro Voluntario, pero ésta última ha sido bloqueada, la Administradora antigua debe:",
+  "alternativas": [
+    "Dejar pendiente el traspaso hasta el desbloqueo de la cuenta de ahorro voluntario.",
+    "Aceptar el traspaso de la cuenta obligatoria, pero rechazar el traspaso de la cuenta de ahorro voluntario.",
+    "Aceptar el traspaso de la Cuenta obligatoria y Cuenta de Ahorro Voluntario.",
+    "Rechazar el traspaso de la Cuenta Obligatoria y Cuenta de Ahorro Voluntario."
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Aceptar el traspaso de la Cuenta obligatoria y Cuenta de Ahorro Voluntario"
+},
+{
+  "id": 245,
+  "pregunta": "Una vez notificada una OTE, ¿puede aceptar la AFP de origen la suscripción de un formulario Cambio de Fondo de Pensiones?",
+  "alternativas": [
+    "Sí, sólo si no se ha efectuado el traspaso.",
+    "Sí, sin ninguna restricción.",
+    "No, salvo que el fondo de destino sea de menor riesgo.",
+    "No, bajo ninguna circunstancia."
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "No, bajo ninguna circunstancia"
+},
+{
+  "id": 246,
+  "pregunta": "La Notificación del traspaso electrónico a la respectiva AFP de origen, debe incluir la fecha de suscripción, la que corresponde a:",
+  "alternativas": [
+    "La fecha de traspaso de saldo.",
+    "La confirmación de la orden de traspaso electrónica.",
+    "La autorización de la orden de traspaso electrónica.",
+    "La revisión lógica de la orden de traspaso electrónica."
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La confirmación de la orden de traspaso electrónica"
+},
+{
+  "id": 247,
+  "pregunta": "Pueden acceder al beneficio de pensión anticipada por enfermedad terminal (PAET), quienes demuestren tener una enfermedad de acuerdo a la Ley:",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Sólo I y III"
+},
+{
+  "id": 248,
+  "pregunta": "En un trámite de Calificación de invalidez, de un afiliado, no cubierto por el seguro de invalidez y sobrevivencia, los gastos de traslados y estadías para la realización de exámenes y peritajes decretados por la Comisión Médica, no disponibles en la región en la que está domiciliado el afiliado, serán de cargo de:",
+  "alternativas": [
+    "El afiliado.",
+    "La Comisión Médica regional.",
+    "La Administradora de Fondos de Pensiones.",
+    "La Compañía de seguros que tiene contratado el seguro de invalidez y sobrevivencia."
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "La Administradora de Fondos de Pensiones"
+},
+{
+  "id": 249,
+  "pregunta": "¿Según la Ley, qué actividades comprende la administración de los Fondos de Pensiones?",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "I, II y III"
+},
+{
+  "id": 250,
+  "pregunta": "Ante el fallecimiento de un beneficiario de pensión garantizada universal PGU los gastos funerarios con tope de UF 15, serán financiados por el Estado en los siguientes casos:",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Sólo I y II"
+},
+{
+  "id": 251,
+  "pregunta": "Ante el fallecimiento de un afiliado pensionado bajo la modalidad de Retiro Programado, la cuota mortuoria puede ser financiada por:",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Sólo II y III"
+},
+{
+  "id": 252,
+  "pregunta": "De acuerdo a la ley ¿Qué prestaciones otorga el Seguro Social Previsional (SSP) únicamente a las mujeres?",
+  "alternativas": [
+    "Bono de Reconocimiento",
+    "Beneficio por Años Cotizados",
+    "Seguro de Invalidez y Sobrevivencia",
+    "Compensación por diferencia de expectativa de vida"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "Compensación por diferencia de expectativa de vida"
+},
+{
+  "id": 253,
+  "pregunta": "¿Cuáles de las siguientes alternativas son correctas con respecto al pago preliminar de pensión?",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "I, II y III"
+},
+{
+  "id": 254,
+  "pregunta": "El primer mes de pago de pensión, en la AFP de destino de un afiliado pensionado acogido a la modalidad retiro programado, cuya OTE hubiese sido aceptada en el mes de noviembre, corresponde al mes de:",
+  "alternativas": [
+    "Noviembre",
+    "Diciembre",
+    "Enero",
+    "Febrero"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Diciembre"
+},
+{
+  "id": 255,
+  "pregunta": "Respecto del procedimiento de pago de asignación familiar, la Ley de pensión garantizada universal PGU señala lo siguiente:",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo II y III",
+    "Sólo I y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "I, II y III"
+},
+{
+  "id": 256,
+  "pregunta": "En caso que corresponda, ¿Quién debe efectuar la cobranza del Ahorro Previsional Voluntario?",
+  "alternativas": [
+    "El IPS o la AFP que registra la afiliación.",
+    "La Superintendencia de Pensiones",
+    "La Superintendencia de Seguridad Social",
+    "La Institución Recaudadora del Ahorro"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "La Institución Recaudadora del Ahorro"
+},
+{
+  "id": 257,
+  "pregunta": "La cantidad expresada en unidades de fomento, que resulte de dividir, cada año, el saldo efectivo de la Cuenta de Capitalización Individual de Cotizaciones Obligatorias del afiliado, por el capital necesario para pagar una unidad de pensión al afiliado y fallecido éste a sus beneficiarios, corresponde a la definición de:",
+  "alternativas": [
+    "Aporte adicional",
+    "Capital necesario",
+    "Anualidad",
+    "Saldo retenido"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Anualidad"
+},
+{
+  "id": 258,
+  "pregunta": "Ante la confirmación de una OTE suscrita por un afiliado voluntario en el mes de Noviembre el comprobante de respaldo de la operación debe indicar que el primer mes en que podrá comenzar a pagar las cotizaciones en la AFP de destino será:",
+  "alternativas": [
+    "Noviembre",
+    "Diciembre",
+    "Enero",
+    "Febrero"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Enero"
+},
+{
+  "id": 259,
+  "pregunta": "¿Cuál es la finalidad del Seguro Social Previsional (SSP)?",
+  "alternativas": [
+    "Competir con las AFP",
+    "Otorgar las prestaciones que establece la ley",
+    "Financiar la Pensión Garantizada Universal (PGU)",
+    "Financiar seguros de salud"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Otorgar las prestaciones que establece la ley"
+},
+{
+  "id": 260,
+  "pregunta": "¿En qué oportunidad el saldo de la cuenta de ahorro voluntario puede ser destinado, en forma total o parcial, al financiamiento de la pensión?",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Sólo II y III"
+},
+{
+  "id": 261,
+  "pregunta": "Un afiliado/a que ha cumplido la edad legal para pensionarse por vejez y que aún no ha presentado la solicitud correspondiente:",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Sólo I y III"
+},
+{
+  "id": 262,
+  "pregunta": "Las comisiones que cobren las AFP por concepto de pago de pensiones en las modalidades retiro programado y renta temporal deben deducirse:",
+  "alternativas": [
+    "Una vez al año en el recálculo de la anualidad.",
+    "Del monto de las respectivas pensiones.",
+    "De la rentabilidad del período.",
+    "Del saldo de la cuenta individual del pensionado."
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Del monto de las respectivas pensiones"
+},
+{
+  "id": 263,
+  "pregunta": "¿Quiénes están excluidos del Beneficio por Años Cotizados?",
+  "alternativas": [
+    "Pensionados por Retiro Programado",
+    "Pensionados titulares por DIPRECA o CAPREDENA",
+    "Pensionados por Renta Temporal",
+    "Pensionados por Renta Vitalicia"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Pensionados titulares por DIPRECA o CAPREDENA"
+},
+{
+  "id": 264,
+  "pregunta": "En un trámite de pensión de Sobrevivencia, el requisito de antigüedad del matrimonio para que la cónyuge sea beneficiaria de pensión no será exigible en las siguientes condiciones:",
+  "alternativas": [
+    "Sólo I o II",
+    "Sólo I o III",
+    "Sólo II o III",
+    "I o II o III"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Sólo I o II"
+},
+{
+  "id": 265,
+  "pregunta": "La Cuenta de Capitalización Individual de Cotizaciones Obligatorias de los pensionados en Retiro Programado y/o Renta Temporal, que no cumplan con los requisitos mínimos de montos de pensión para Vejez Anticipada, debe permanecer en:",
+  "alternativas": [
+    "El Fondo de Pensiones Tipo E",
+    "Los Fondos de Pensiones Tipo D o E",
+    "Los Fondos de Pensiones Tipo C, D o E",
+    "El Fondo de Pensiones Tipo B, C, D o E"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Los Fondos de Pensiones Tipo C, D o E"
+},
+{
+  "id": 266,
+  "pregunta": "Si la fecha de afiliación de un trabajador a la nueva AFP es el día 1 de diciembre, la respectiva OTE fue suscrita en el mes de:",
+  "alternativas": [
+    "Octubre",
+    "Noviembre",
+    "Diciembre",
+    "Septiembre"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Noviembre"
+},
+{
+  "id": 267,
+  "pregunta": "¿Cómo se diferencian los distintos tipos de fondos?",
+  "alternativas": [
+    "Por la proporción de sus recursos invertidos en instrumentos extranjeros.",
+    "Por la proporción de sus recursos invertidos en instrumentos estatales.",
+    "Por la proporción de sus recursos invertidos en títulos financieros de renta variable.",
+    "Por la proporción de sus recursos invertidos en instrumentos privados."
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Por la proporción de sus recursos invertidos en títulos financieros de renta variable"
+},
+{
+  "id": 268,
+  "pregunta": "Los Depósitos Convenidos realizados por un empleador en una AFP o en una Institución Autorizada y la rentabilidad generada por ellos, pueden ser retirados:",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Sólo II y III"
+},
+{
+  "id": 269,
+  "pregunta": "En el Régimen General de Tributación, el afiliado dependiente o pequeño contribuyente queda exento del Impuesto Global Complementario cuando la rentabilidad real girada en el año calendario de sus cuentas de ahorro no excede:",
+  "alternativas": [
+    "Las 30 UTA",
+    "Las 30 UTM",
+    "Las 100 UTA",
+    "Las 100 UTM"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Las 30 UTM"
+},
+{
+  "id": 270,
+  "pregunta": "La AFP deberá acoger favorablemente el requerimiento de anulación de una solicitud de Cambio de Fondos de Pensiones, si ésta es presentada en la siguiente oportunidad:",
+  "alternativas": [
+    "Dentro de las 24 horas siguientes de efectuada la Solicitud de Cambio de Fondos de Pensiones.",
+    "Durante el mismo día calendario de efectuada la Solicitud de Cambio de Fondos de Pensiones.",
+    "Dentro de las 48 horas siguientes de efectuada la solicitud de Cambio de Fondos de Pensiones.",
+    "Dentro de los 3 días hábiles de efectuada la Solicitud de Cambio de Fondos de Pensiones."
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Durante el mismo día calendario de efectuada la Solicitud de Cambio de Fondos de Pensiones"
+},
+{
+  "id": 271,
+  "pregunta": "El depósito de Ahorro Voluntario pagado directamente por un afiliado o un titular, debe efectuarse mediante:",
+  "alternativas": [
+    "Un formulario diferente de aquel con que se paga la respectiva cotización obligatoria.",
+    "El mismo formulario con que se paga la respectiva cotización obligatoria.",
+    "El mismo formulario con que se paga el Ahorro Previsional Voluntario.",
+    "El mismo formulario de descuento de la Cuenta de Ahorro Voluntario."
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Un formulario diferente de aquel con que se paga la respectiva cotización obligatoria"
+},
+{
+  "id": 272,
+  "pregunta": "Cuando un afiliado concurre presencialmente a la oficina de la AFP elegida ¿cómo debe proceder la AFP para suscribir una OTE?",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Sólo I y II"
+},
+{
+  "id": 273,
+  "pregunta": "¿Puede ser anulada una Solicitud de Certificación de Enfermo Terminal (PAET)?",
+  "alternativas": [
+    "Sí, hasta antes que sea certificado como enfermo terminal por la AFP en el proceso transitorio.",
+    "Sí, hasta antes que sea certificado como enfermo terminal por el Consejo Médico, cuando corresponda.",
+    "Sí, hasta antes que se realice el primer pago del beneficio.",
+    "Sí, hasta antes que sea emitido el dictamen ejecutoriado que otorga la invalidez."
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Sí, hasta antes que se realice el primer pago del beneficio"
+},
+{
+  "id": 274,
+  "pregunta": "Si una AFP está en funcionamiento, en qué oportunidad debe determinar el valor de la cuota de los fondos de pensiones que administra?",
+  "alternativas": [
+    "El primer día hábil de cada mes.",
+    "El último día hábil de cada mes.",
+    "Diariamente.",
+    "Solamente cada día que el Fondo de Pensiones aumente su valor."
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Diariamente"
+},
+{
+  "id": 275,
+  "pregunta": "Los siguientes hechos serán considerados una falta a la responsabilidad por parte de la administradora, debiendo esta hacerse responsable patrimonialmente en beneficio de sus afiliados:",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "I, II y III"
+},
+{
+  "id": 276,
+  "pregunta": "La principal característica en la inversión de los recursos del Fondo de Pensiones Tipo A es:",
+  "alternativas": [
+    "Mayor proporción de sus inversiones en instrumentos de Renta Fija.",
+    "Mayor proporción de sus inversiones en instrumentos de Renta Variable.",
+    "Combinación de un 50% en instrumentos de Renta Variable y un 50% en instrumentos de Renta Fija.",
+    "Mayor proporción de sus inversiones en instrumentos extranjeros."
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Mayor proporción de sus inversiones en instrumentos de Renta Variable"
+},
+{
+  "id": 277,
+  "pregunta": "¿Cuándo se paga el impuesto que afecta a los retiros de cotizaciones voluntarias y/o depósitos de ahorro previsional voluntario acogidos al artículo 20 L letra b, del DL 3500?",
+  "alternativas": [
+    "Al momento del retiro.",
+    "En la misma oportunidad que el impuesto global complementario.",
+    "Al término del año calendario en que se efectuaron los retiros.",
+    "El último día hábil del mes en que se efectuó el retiro."
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "En la misma oportunidad que el impuesto global complementario"
+},
+{
+  "id": 278,
+  "pregunta": "El plazo máximo para traspasar los recursos de los distintos planes de ahorro previsional voluntario, en ningún caso podrá ser superior a:",
+  "alternativas": [
+    "30 días corridos desde la recepción del formulario Selección de Alternativas de Ahorro Previsional Voluntario",
+    "30 días hábiles desde la recepción del formulario Selección de Alternativas de Ahorro Previsional Voluntario",
+    "30 días corridos desde la suscripción del formulario Selección de Alternativas de Ahorro Previsional Voluntario",
+    "30 días hábiles desde la suscripción del formulario Selección de Alternativas de Ahorro Previsional Voluntario"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "30 días corridos desde la recepción del formulario Selección de Alternativas de Ahorro Previsional Voluntario"
+},
+{
+  "id": 279,
+  "pregunta": "En un trámite de pensión de sobrevivencia, un hijo no inválido, mayor de 18 años y menor de 24 años, debe acreditar su calidad de beneficiario adjuntando los siguientes documentos:",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II o III",
+    "I y II o III"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Sólo I y II"
+},
+{
+  "id": 280,
+  "pregunta": "La vigencia del beneficio de Bono por hijo nacido vivo rige, para las mujeres pensionadas a contar del:",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "Sólo III"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Sólo I y II"
+},
+{
+  "id": 281,
+  "pregunta": "El patrimonio de cada Fondo de Pensiones está constituido por lo siguiente:",
+  "alternativas": [
+    "Sólo I",
+    "Sólo I y II",
+    "Sólo I y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "I, II y III"
+},
+{
+  "id": 282,
+  "pregunta": "¿Cuál o cuáles de los siguientes son requisitos para obtener la Compensación por Expectativa de Vida?",
+  "alternativas": [
+    "Sólo I",
+    "Sólo II",
+    "Sólo III",
+    "Sólo II y III"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "Sólo II y III"
+},
+{
+  "id": 283,
+  "pregunta": "De las cuentas personales que mantiene un trabajador en una AFP, ¿Cuál de las siguientes se traspasa obligatoriamente por el hecho de suscribir una OTE?",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "I, II y III"
+},
+{
+  "id": 284,
+  "pregunta": "Entre otros, son potenciales beneficiarios de pensión garantizada universal PGU, quienes cumpliendo con el requisito de edad, residencia y focalización:",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "I, II y III"
+},
+{
+  "id": 285,
+  "pregunta": "De cumplirse requisitos, el pago del beneficio pensión garantizada universal (PGU) se devenga a contar de la siguiente fecha:",
+  "alternativas": [
+    "Sólo I o II",
+    "Sólo I o III",
+    "Sólo II o III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Sólo I o II"
+},
+{
+  "id": 286,
+  "pregunta": "Un hombre es beneficiario de pensión de sobrevivencia si al momento del fallecimiento de su cónyuge:",
+  "alternativas": [
+    "Sólo I o II",
+    "Sólo I o III",
+    "Sólo II o III",
+    "I o II o III"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "I o II o III"
+},
+{
+  "id": 287,
+  "pregunta": "El Consejo Técnico de Inversiones está compuesto entre otros por:",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "I, II y III"
+},
+{
+  "id": 288,
+  "pregunta": "Si el afiliado que suscribe una OTE se encuentra cesante, el recuadro correspondiente al Nombre o Razón Social del Empleador:",
+  "alternativas": [
+    "Queda en blanco.",
+    "Se completa con la expresión 'No registra empleador'.",
+    "Se completa con la palabra 'Cesante'.",
+    "Se completa con la palabra 'Desempleado'."
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Se completa con la palabra 'Cesante'"
+},
+{
+  "id": 289,
+  "pregunta": "¿A cuál de los siguientes Fondos NO puede optar un pensionado que no cumple lo establecido en el inciso primero del artículo 68 del DL 3500 con el saldo de su Cuenta de Capitalización Individual de Cotizaciones Obligatorias?",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Sólo I y II"
+},
+{
+  "id": 290,
+  "pregunta": "El Patrimonio de los Fondos de Pensiones está constituido entre otros por:",
+  "alternativas": [
+    "Sólo I y II",
+    "Sólo I y III",
+    "Sólo II y III",
+    "I, II y III"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "I, II y III"
+},
+{
+  "id": 291,
+  "pregunta": "¿Cuáles son los límites de inversión máximo y mínimo en instrumentos de renta variable en el Fondo Tipo A?",
+  "alternativas": [
+    "80% y 50% respectivamente.",
+    "90% y 40% respectivamente.",
+    "80% y 40% respectivamente.",
+    "50% y 50% respectivamente."
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "80% y 40% respectivamente"
+},
+{
+  "id": 292,
+  "pregunta": "¿Qué se entiende por pensiones transitorias?",
+  "alternativas": [
+    "Pensiones originadas mediante un primer dictamen que declare invalidez parcial.",
+    "Pensiones que originan pagos preliminares en espera de la pensión definitiva.",
+    "Pensiones originadas mediante un segundo dictamen de invalidez.",
+    "Pensiones que se originan por un accidente del trabajo o enfermedad profesional."
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Pensiones originadas mediante un primer dictamen que declare invalidez parcial"
+},
+{
+  "id": 293,
+  "pregunta": "¿A qué valor corresponde el Encaje de un Fondo de Pensiones Tipo E administrado por una AFP?",
+  "alternativas": [
+    "Al 5% del patrimonio de la Sociedad Administradora.",
+    "Al 5% del valor del Fondo.",
+    "Al 1% del valor del Fondo.",
+    "Al 1% del patrimonio de la Sociedad Administradora."
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Al 1% del valor del Fondo"
+},
+{
+  "id": 294,
+  "pregunta": "El Bono de Reconocimiento es un título emitido por el Estado a favor de:",
+  "alternativas": [
+    "Afiliados al sistema antiguo que se cambiaron al nuevo sistema.",
+    "Afiliados voluntarios.",
+    "Afiliados extranjeros.",
+    "Afiliados que cotizan en el sistema de salud."
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Afiliados al sistema antiguo que se cambiaron al nuevo sistema"
+},
+{
+  "id": 295,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central.",
+    "La Superintendencia de Pensiones.",
+    "El Ministerio de Hacienda.",
+    "La Tesorería General de la República."
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 296,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado cumple la edad legal y requisitos de cotización?",
+  "alternativas": [
+    "Pensión de Invalidez.",
+    "Pensión de Vejez.",
+    "Pensión de Sobrevivencia.",
+    "Pensión Anticipada."
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Pensión de Vejez"
+},
+{
+  "id": 297,
+  "pregunta": "¿Qué tipo de pensión se otorga a los beneficiarios en caso de fallecimiento del afiliado?",
+  "alternativas": [
+    "Pensión de Invalidez.",
+    "Pensión de Vejez.",
+    "Pensión de Sobrevivencia.",
+    "Pensión Anticipada."
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Pensión de Sobrevivencia"
+},
+{
+  "id": 298,
+  "pregunta": "¿Qué organismo administra el Seguro de Invalidez y Sobrevivencia?",
+  "alternativas": [
+    "Las AFP.",
+    "Las compañías de seguros.",
+    "El Banco Central.",
+    "El Ministerio del Trabajo."
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Las compañías de seguros"
+},
+{
+  "id": 299,
+  "pregunta": "¿Qué tipo de fondo tiene menor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A.",
+    "Fondo Tipo B.",
+    "Fondo Tipo C.",
+    "Fondo Tipo E."
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "Fondo Tipo E"
+},
+{
+  "id": 300,
+  "pregunta": "¿Qué organismo emite el dictamen de invalidez para acceder a pensión?",
+  "alternativas": [
+    "La Superintendencia de Pensiones.",
+    "El Consejo Médico.",
+    "La Comisión Médica.",
+    "El Ministerio de Salud."
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "La Comisión Médica"
+},
+{
+  "id": 301,
+  "pregunta": "¿Qué organismo administra el Seguro de Invalidez y Sobrevivencia?",
+  "alternativas": [
+    "Las AFP",
+    "Las compañías de seguros",
+    "El Banco Central",
+    "El Ministerio del Trabajo"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Las compañías de seguros"
+},
+{
+  "id": 302,
+  "pregunta": "¿Qué tipo de fondo tiene mayor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Fondo Tipo A"
+},
+{
+  "id": 303,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado queda inválido total o parcial?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Pensión de Invalidez"
+},
+{
+  "id": 304,
+  "pregunta": "¿Qué organismo emite el dictamen de invalidez para acceder a pensión?",
+  "alternativas": [
+    "La Superintendencia de Pensiones",
+    "El Consejo Médico",
+    "La Comisión Médica",
+    "El Ministerio de Salud"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "La Comisión Médica"
+},
+{
+  "id": 305,
+  "pregunta": "¿Qué tipo de fondo tiene menor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "Fondo Tipo E"
+},
+{
+  "id": 306,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 307,
+  "pregunta": "¿Qué tipo de pensión se otorga a los beneficiarios en caso de fallecimiento del afiliado?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Pensión de Sobrevivencia"
+},
+{
+  "id": 308,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 309,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado cumple la edad legal y requisitos de cotización?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Pensión de Vejez"
+},
+{
+  "id": 310,
+  "pregunta": "¿Qué organismo emite el Bono de Reconocimiento?",
+  "alternativas": [
+    "El Banco Central",
+    "El Estado",
+    "La Superintendencia de Pensiones",
+    "El IPS"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El Estado"
+},
+{
+  "id": 311,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 312,
+  "pregunta": "¿Qué rentabilidad se aplica a la bonificación por hijo nacido vivo de las mujeres que sean madres con posterioridad al 01 de Julio 2009?",
+  "alternativas": [
+    "La rentabilidad nominal anual promedio de los Fondos tipo E.",
+    "La rentabilidad nominal anual promedio de todos los Fondos tipo C.",
+    "La rentabilidad del Fondo de Pensiones de la Cuenta de Capitalización Individual de afiliado voluntario.",
+    "La rentabilidad real anual promedio de los Fondos tipo C."
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La rentabilidad nominal anual promedio de todos los Fondos tipo C"
+},
+{
+  "id": 313,
+  "pregunta": "El abono de cotizaciones y depósitos posteriores a una distribución de saldos, se debe efectuar:",
+  "alternativas": [
+    "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio.",
+    "En el Fondo de Pensiones que tenga mayor saldo en pesos al efectuar la operación.",
+    "En el Fondo de Pensiones de menor riesgo relativo si los saldos son similares.",
+    "Ninguna de las anteriores."
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio"
+},
+{
+  "id": 314,
+  "pregunta": "¿Qué organismo emite el Bono de Reconocimiento?",
+  "alternativas": [
+    "El Banco Central",
+    "El Estado",
+    "La Superintendencia de Pensiones",
+    "El IPS"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El Estado"
+},
+{
+  "id": 315,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado cumple la edad legal y requisitos de cotización?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Pensión de Vejez"
+},
+{
+  "id": 316,
+  "pregunta": "¿Qué tipo de pensión se otorga a los beneficiarios en caso de fallecimiento del afiliado?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Pensión de Sobrevivencia"
+},
+{
+  "id": 317,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado queda inválido total o parcial?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Pensión de Invalidez"
+},
+{
+  "id": 318,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 319,
+  "pregunta": "¿Qué tipo de fondo tiene mayor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Fondo Tipo A"
+},
+{
+  "id": 320,
+  "pregunta": "¿Qué tipo de fondo tiene menor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "Fondo Tipo E"
+},
+{
+  "id": 321,
+  "pregunta": "¿Qué organismo administra el Seguro de Invalidez y Sobrevivencia?",
+  "alternativas": [
+    "Las AFP",
+    "Las compañías de seguros",
+    "El Banco Central",
+    "El Ministerio del Trabajo"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Las compañías de seguros"
+},
+{
+  "id": 322,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 323,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 324,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado cumple la edad legal y requisitos de cotización?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Pensión de Vejez"
+},
+{
+  "id": 325,
+  "pregunta": "¿Qué tipo de pensión se otorga a los beneficiarios en caso de fallecimiento del afiliado?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Pensión de Sobrevivencia"
+},
+{
+  "id": 326,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado queda inválido total o parcial?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Pensión de Invalidez"
+},
+{
+  "id": 327,
+  "pregunta": "¿Qué organismo emite el Bono de Reconocimiento?",
+  "alternativas": [
+    "El Banco Central",
+    "El Estado",
+    "La Superintendencia de Pensiones",
+    "El IPS"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El Estado"
+},
+{
+  "id": 328,
+  "pregunta": "¿Qué tipo de fondo tiene mayor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Fondo Tipo A"
+},
+{
+  "id": 329,
+  "pregunta": "¿Qué tipo de fondo tiene menor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "Fondo Tipo E"
+},
+{
+  "id": 330,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 331,
+  "pregunta": "¿Qué organismo administra el Seguro de Invalidez y Sobrevivencia?",
+  "alternativas": [
+    "Las AFP",
+    "Las compañías de seguros",
+    "El Banco Central",
+    "El Ministerio del Trabajo"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Las compañías de seguros"
+},
+{
+  "id": 332,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 333,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 334,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado cumple la edad legal y requisitos de cotización?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Pensión de Vejez"
+},
+{
+  "id": 335,
+  "pregunta": "¿Qué tipo de pensión se otorga a los beneficiarios en caso de fallecimiento del afiliado?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Pensión de Sobrevivencia"
+},
+{
+  "id": 336,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado queda inválido total o parcial?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Pensión de Invalidez"
+},
+{
+  "id": 337,
+  "pregunta": "¿Qué organismo emite el Bono de Reconocimiento?",
+  "alternativas": [
+    "El Banco Central",
+    "El Estado",
+    "La Superintendencia de Pensiones",
+    "El IPS"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El Estado"
+},
+{
+  "id": 338,
+  "pregunta": "¿Qué tipo de fondo tiene mayor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Fondo Tipo A"
+},
+{
+  "id": 339,
+  "pregunta": "¿Qué tipo de fondo tiene menor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "Fondo Tipo E"
+},
+{
+  "id": 340,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 341,
+  "pregunta": "¿Qué rentabilidad se aplica a la bonificación por hijo nacido vivo de las mujeres que sean madres con posterioridad al 01 de Julio 2009?",
+  "alternativas": [
+    "La rentabilidad nominal anual promedio de los Fondos tipo E.",
+    "La rentabilidad nominal anual promedio de todos los Fondos tipo C.",
+    "La rentabilidad del Fondo de Pensiones de la Cuenta de Capitalización Individual de afiliado voluntario.",
+    "La rentabilidad real anual promedio de los Fondos tipo C."
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La rentabilidad nominal anual promedio de todos los Fondos tipo C"
+},
+{
+  "id": 342,
+  "pregunta": "El abono de cotizaciones y depósitos posteriores a una distribución de saldos, se debe efectuar:",
+  "alternativas": [
+    "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio.",
+    "En el Fondo de Pensiones que tenga mayor saldo en pesos al efectuar la operación.",
+    "En el Fondo de Pensiones de menor riesgo relativo si los saldos son similares.",
+    "Ninguna de las anteriores."
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio"
+},
+{
+  "id": 343,
+  "pregunta": "¿Qué organismo emite el Bono de Reconocimiento?",
+  "alternativas": [
+    "El Banco Central",
+    "El Estado",
+    "La Superintendencia de Pensiones",
+    "El IPS"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El Estado"
+},
+{
+  "id": 344,
+  "pregunta": "¿Qué organismo administra el Seguro de Invalidez y Sobrevivencia?",
+  "alternativas": [
+    "Las AFP",
+    "Las compañías de seguros",
+    "El Banco Central",
+    "El Ministerio del Trabajo"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Las compañías de seguros"
+},
+{
+  "id": 345,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 346,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 347,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado cumple la edad legal y requisitos de cotización?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Pensión de Vejez"
+},
+{
+  "id": 348,
+  "pregunta": "¿Qué tipo de pensión se otorga a los beneficiarios en caso de fallecimiento del afiliado?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Pensión de Sobrevivencia"
+},
+{
+  "id": 349,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado queda inválido total o parcial?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Pensión de Invalidez"
+},
+{
+  "id": 350,
+  "pregunta": "¿Qué organismo emite el Bono de Reconocimiento?",
+  "alternativas": [
+    "El Banco Central",
+    "El Estado",
+    "La Superintendencia de Pensiones",
+    "El IPS"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El Estado"
+},
+{
+  "id": 351,
+  "pregunta": "¿Qué tipo de fondo tiene mayor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Fondo Tipo A"
+},
+{
+  "id": 352,
+  "pregunta": "¿Qué tipo de fondo tiene menor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "Fondo Tipo E"
+},
+{
+  "id": 353,
+  "pregunta": "¿Qué rentabilidad se aplica a la bonificación por hijo nacido vivo de las mujeres que sean madres con posterioridad al 01 de Julio 2009?",
+  "alternativas": [
+    "La rentabilidad nominal anual promedio de los Fondos tipo E.",
+    "La rentabilidad nominal anual promedio de todos los Fondos tipo C.",
+    "La rentabilidad del Fondo de Pensiones de la Cuenta de Capitalización Individual de afiliado voluntario.",
+    "La rentabilidad real anual promedio de los Fondos tipo C."
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La rentabilidad nominal anual promedio de todos los Fondos tipo C"
+},
+{
+  "id": 354,
+  "pregunta": "El abono de cotizaciones y depósitos posteriores a una distribución de saldos, se debe efectuar:",
+  "alternativas": [
+    "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio.",
+    "En el Fondo de Pensiones que tenga mayor saldo en pesos al efectuar la operación.",
+    "En el Fondo de Pensiones de menor riesgo relativo si los saldos son similares.",
+    "Ninguna de las anteriores."
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio"
+},
+{
+  "id": 355,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 356,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 357,
+  "pregunta": "¿Qué organismo administra el Seguro de Invalidez y Sobrevivencia?",
+  "alternativas": [
+    "Las AFP",
+    "Las compañías de seguros",
+    "El Banco Central",
+    "El Ministerio del Trabajo"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Las compañías de seguros"
+},
+{
+  "id": 358,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 359,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 360,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado cumple la edad legal y requisitos de cotización?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Pensión de Vejez"
+},
+{
+  "id": 361,
+  "pregunta": "¿Qué tipo de pensión se otorga a los beneficiarios en caso de fallecimiento del afiliado?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Pensión de Sobrevivencia"
+},
+{
+  "id": 362,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado queda inválido total o parcial?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Pensión de Invalidez"
+},
+{
+  "id": 363,
+  "pregunta": "¿Qué organismo emite el Bono de Reconocimiento?",
+  "alternativas": [
+    "El Banco Central",
+    "El Estado",
+    "La Superintendencia de Pensiones",
+    "El IPS"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El Estado"
+},
+{
+  "id": 364,
+  "pregunta": "¿Qué tipo de fondo tiene mayor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Fondo Tipo A"
+},
+{
+  "id": 365,
+  "pregunta": "¿Qué tipo de fondo tiene menor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "Fondo Tipo E"
+},
+{
+  "id": 366,
+  "pregunta": "¿Qué rentabilidad se aplica a la bonificación por hijo nacido vivo de las mujeres que sean madres con posterioridad al 01 de Julio 2009?",
+  "alternativas": [
+    "La rentabilidad nominal anual promedio de los Fondos tipo E.",
+    "La rentabilidad nominal anual promedio de todos los Fondos tipo C.",
+    "La rentabilidad del Fondo de Pensiones de la Cuenta de Capitalización Individual de afiliado voluntario.",
+    "La rentabilidad real anual promedio de los Fondos tipo C."
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La rentabilidad nominal anual promedio de todos los Fondos tipo C"
+},
+{
+  "id": 367,
+  "pregunta": "El abono de cotizaciones y depósitos posteriores a una distribución de saldos, se debe efectuar:",
+  "alternativas": [
+    "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio.",
+    "En el Fondo de Pensiones que tenga mayor saldo en pesos al efectuar la operación.",
+    "En el Fondo de Pensiones de menor riesgo relativo si los saldos son similares.",
+    "Ninguna de las anteriores."
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio"
+},
+{
+  "id": 368,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 369,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 370,
+  "pregunta": "¿Qué organismo administra el Seguro de Invalidez y Sobrevivencia?",
+  "alternativas": [
+    "Las AFP",
+    "Las compañías de seguros",
+    "El Banco Central",
+    "El Ministerio del Trabajo"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Las compañías de seguros"
+},
+{
+  "id": 371,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 372,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 373,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado cumple la edad legal y requisitos de cotización?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Pensión de Vejez"
+},
+{
+  "id": 374,
+  "pregunta": "¿Qué tipo de pensión se otorga a los beneficiarios en caso de fallecimiento del afiliado?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Pensión de Sobrevivencia"
+},
+{
+  "id": 375,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado queda inválido total o parcial?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Pensión de Invalidez"
+},
+{
+  "id": 376,
+  "pregunta": "¿Qué organismo emite el Bono de Reconocimiento?",
+  "alternativas": [
+    "El Banco Central",
+    "El Estado",
+    "La Superintendencia de Pensiones",
+    "El IPS"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El Estado"
+},
+{
+  "id": 377,
+  "pregunta": "¿Qué tipo de fondo tiene mayor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Fondo Tipo A"
+},
+{
+  "id": 378,
+  "pregunta": "¿Qué tipo de fondo tiene menor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "Fondo Tipo E"
+},
+{
+  "id": 379,
+  "pregunta": "¿Qué rentabilidad se aplica a la bonificación por hijo nacido vivo de las mujeres que sean madres con posterioridad al 01 de Julio 2009?",
+  "alternativas": [
+    "La rentabilidad nominal anual promedio de los Fondos tipo E.",
+    "La rentabilidad nominal anual promedio de todos los Fondos tipo C.",
+    "La rentabilidad del Fondo de Pensiones de la Cuenta de Capitalización Individual de afiliado voluntario.",
+    "La rentabilidad real anual promedio de los Fondos tipo C."
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La rentabilidad nominal anual promedio de todos los Fondos tipo C"
+},
+{
+  "id": 380,
+  "pregunta": "El abono de cotizaciones y depósitos posteriores a una distribución de saldos, se debe efectuar:",
+  "alternativas": [
+    "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio.",
+    "En el Fondo de Pensiones que tenga mayor saldo en pesos al efectuar la operación.",
+    "En el Fondo de Pensiones de menor riesgo relativo si los saldos son similares.",
+    "Ninguna de las anteriores."
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio"
+},
+{
+  "id": 381,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 382,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 383,
+  "pregunta": "¿Qué organismo administra el Seguro de Invalidez y Sobrevivencia?",
+  "alternativas": [
+    "Las AFP",
+    "Las compañías de seguros",
+    "El Banco Central",
+    "El Ministerio del Trabajo"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Las compañías de seguros"
+},
+{
+  "id": 384,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 385,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 386,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado cumple la edad legal y requisitos de cotización?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Pensión de Vejez"
+},
+{
+  "id": 387,
+  "pregunta": "¿Qué tipo de pensión se otorga a los beneficiarios en caso de fallecimiento del afiliado?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Pensión de Sobrevivencia"
+},
+{
+  "id": 388,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado queda inválido total o parcial?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Pensión de Invalidez"
+},
+{
+  "id": 389,
+  "pregunta": "¿Qué organismo emite el Bono de Reconocimiento?",
+  "alternativas": [
+    "El Banco Central",
+    "El Estado",
+    "La Superintendencia de Pensiones",
+    "El IPS"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El Estado"
+},
+{
+  "id": 390,
+  "pregunta": "¿Qué tipo de fondo tiene mayor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Fondo Tipo A"
+},
+{
+  "id": 391,
+  "pregunta": "¿Qué tipo de fondo tiene menor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "Fondo Tipo E"
+},
+{
+  "id": 392,
+  "pregunta": "¿Qué rentabilidad se aplica a la bonificación por hijo nacido vivo de las mujeres que sean madres con posterioridad al 01 de Julio 2009?",
+  "alternativas": [
+    "La rentabilidad nominal anual promedio de los Fondos tipo E.",
+    "La rentabilidad nominal anual promedio de todos los Fondos tipo C.",
+    "La rentabilidad del Fondo de Pensiones de la Cuenta de Capitalización Individual de afiliado voluntario.",
+    "La rentabilidad real anual promedio de los Fondos tipo C."
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La rentabilidad nominal anual promedio de todos los Fondos tipo C"
+},
+{
+  "id": 393,
+  "pregunta": "El abono de cotizaciones y depósitos posteriores a una distribución de saldos, se debe efectuar:",
+  "alternativas": [
+    "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio.",
+    "En el Fondo de Pensiones que tenga mayor saldo en pesos al efectuar la operación.",
+    "En el Fondo de Pensiones de menor riesgo relativo si los saldos son similares.",
+    "Ninguna de las anteriores."
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio"
+},
+{
+  "id": 394,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 395,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 396,
+  "pregunta": "¿Qué organismo administra el Seguro de Invalidez y Sobrevivencia?",
+  "alternativas": [
+    "Las AFP",
+    "Las compañías de seguros",
+    "El Banco Central",
+    "El Ministerio del Trabajo"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Las compañías de seguros"
+},
+{
+  "id": 397,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 398,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 399,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado cumple la edad legal y requisitos de cotización?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Pensión de Vejez"
+},
+{
+  "id": 400,
+  "pregunta": "¿Qué tipo de pensión se otorga a los beneficiarios en caso de fallecimiento del afiliado?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Pensión de Sobrevivencia"
+},
+{
+  "id": 401,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado queda inválido total o parcial?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Pensión de Invalidez"
+},
+{
+  "id": 402,
+  "pregunta": "¿Qué organismo emite el Bono de Reconocimiento?",
+  "alternativas": [
+    "El Banco Central",
+    "El Estado",
+    "La Superintendencia de Pensiones",
+    "El IPS"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El Estado"
+},
+{
+  "id": 403,
+  "pregunta": "¿Qué tipo de fondo tiene mayor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Fondo Tipo A"
+},
+{
+  "id": 404,
+  "pregunta": "¿Qué tipo de fondo tiene menor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "Fondo Tipo E"
+},
+{
+  "id": 405,
+  "pregunta": "¿Qué rentabilidad se aplica a la bonificación por hijo nacido vivo de las mujeres que sean madres con posterioridad al 01 de Julio 2009?",
+  "alternativas": [
+    "La rentabilidad nominal anual promedio de los Fondos tipo E.",
+    "La rentabilidad nominal anual promedio de todos los Fondos tipo C.",
+    "La rentabilidad del Fondo de Pensiones de la Cuenta de Capitalización Individual de afiliado voluntario.",
+    "La rentabilidad real anual promedio de los Fondos tipo C."
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La rentabilidad nominal anual promedio de todos los Fondos tipo C"
+},
+{
+  "id": 406,
+  "pregunta": "El abono de cotizaciones y depósitos posteriores a una distribución de saldos, se debe efectuar:",
+  "alternativas": [
+    "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio.",
+    "En el Fondo de Pensiones que tenga mayor saldo en pesos al efectuar la operación.",
+    "En el Fondo de Pensiones de menor riesgo relativo si los saldos son similares.",
+    "Ninguna de las anteriores."
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio"
+},
+{
+  "id": 407,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 408,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 409,
+  "pregunta": "¿Qué organismo administra el Seguro de Invalidez y Sobrevivencia?",
+  "alternativas": [
+    "Las AFP",
+    "Las compañías de seguros",
+    "El Banco Central",
+    "El Ministerio del Trabajo"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Las compañías de seguros"
+},
+{
+  "id": 410,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 411,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 412,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado cumple la edad legal y requisitos de cotización?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Pensión de Vejez"
+},
+{
+  "id": 413,
+  "pregunta": "¿Qué tipo de pensión se otorga a los beneficiarios en caso de fallecimiento del afiliado?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Pensión de Sobrevivencia"
+},
+{
+  "id": 414,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado queda inválido total o parcial?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Pensión de Invalidez"
+},
+{
+  "id": 415,
+  "pregunta": "¿Qué organismo emite el Bono de Reconocimiento?",
+  "alternativas": [
+    "El Banco Central",
+    "El Estado",
+    "La Superintendencia de Pensiones",
+    "El IPS"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El Estado"
+},
+{
+  "id": 416,
+  "pregunta": "¿Qué tipo de fondo tiene mayor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Fondo Tipo A"
+},
+{
+  "id": 417,
+  "pregunta": "¿Qué tipo de fondo tiene menor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "Fondo Tipo E"
+},
+{
+  "id": 418,
+  "pregunta": "¿Qué rentabilidad se aplica a la bonificación por hijo nacido vivo de las mujeres que sean madres con posterioridad al 01 de Julio 2009?",
+  "alternativas": [
+    "La rentabilidad nominal anual promedio de los Fondos tipo E.",
+    "La rentabilidad nominal anual promedio de todos los Fondos tipo C.",
+    "La rentabilidad del Fondo de Pensiones de la Cuenta de Capitalización Individual de afiliado voluntario.",
+    "La rentabilidad real anual promedio de los Fondos tipo C."
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La rentabilidad nominal anual promedio de todos los Fondos tipo C"
+},
+{
+  "id": 419,
+  "pregunta": "El abono de cotizaciones y depósitos posteriores a una distribución de saldos, se debe efectuar:",
+  "alternativas": [
+    "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio.",
+    "En el Fondo de Pensiones que tenga mayor saldo en pesos al efectuar la operación.",
+    "En el Fondo de Pensiones de menor riesgo relativo si los saldos son similares.",
+    "Ninguna de las anteriores."
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio"
+},
+{
+  "id": 420,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 421,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 422,
+  "pregunta": "¿Qué organismo administra el Seguro de Invalidez y Sobrevivencia?",
+  "alternativas": [
+    "Las AFP",
+    "Las compañías de seguros",
+    "El Banco Central",
+    "El Ministerio del Trabajo"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Las compañías de seguros"
+},
+{
+  "id": 423,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 424,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+},
+{
+  "id": 425,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado cumple la edad legal y requisitos de cotización?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "Pensión de Vejez"
+},
+{
+  "id": 426,
+  "pregunta": "¿Qué tipo de pensión se otorga a los beneficiarios en caso de fallecimiento del afiliado?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "c",
+  "respuestaTexto": "Pensión de Sobrevivencia"
+},
+{
+  "id": 427,
+  "pregunta": "¿Qué tipo de pensión se otorga cuando el afiliado queda inválido total o parcial?",
+  "alternativas": [
+    "Pensión de Invalidez",
+    "Pensión de Vejez",
+    "Pensión de Sobrevivencia",
+    "Pensión Anticipada"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Pensión de Invalidez"
+},
+{
+  "id": 428,
+  "pregunta": "¿Qué organismo emite el Bono de Reconocimiento?",
+  "alternativas": [
+    "El Banco Central",
+    "El Estado",
+    "La Superintendencia de Pensiones",
+    "El IPS"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El Estado"
+},
+{
+  "id": 429,
+  "pregunta": "¿Qué tipo de fondo tiene mayor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "Fondo Tipo A"
+},
+{
+  "id": 430,
+  "pregunta": "¿Qué tipo de fondo tiene menor proporción de inversión en renta variable?",
+  "alternativas": [
+    "Fondo Tipo A",
+    "Fondo Tipo B",
+    "Fondo Tipo C",
+    "Fondo Tipo E"
+  ],
+  "respuestaLetra": "d",
+  "respuestaTexto": "Fondo Tipo E"
+},
+{
+  "id": 431,
+  "pregunta": "¿Qué rentabilidad se aplica a la bonificación por hijo nacido vivo de las mujeres que sean madres con posterioridad al 01 de Julio 2009?",
+  "alternativas": [
+    "La rentabilidad nominal anual promedio de los Fondos tipo E.",
+    "La rentabilidad nominal anual promedio de todos los Fondos tipo C.",
+    "La rentabilidad del Fondo de Pensiones de la Cuenta de Capitalización Individual de afiliado voluntario.",
+    "La rentabilidad real anual promedio de los Fondos tipo C."
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La rentabilidad nominal anual promedio de todos los Fondos tipo C"
+},
+{
+  "id": 432,
+  "pregunta": "El abono de cotizaciones y depósitos posteriores a una distribución de saldos, se debe efectuar:",
+  "alternativas": [
+    "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio.",
+    "En el Fondo de Pensiones que tenga mayor saldo en pesos al efectuar la operación.",
+    "En el Fondo de Pensiones de menor riesgo relativo si los saldos son similares.",
+    "Ninguna de las anteriores."
+  ],
+  "respuestaLetra": "a",
+  "respuestaTexto": "En el Fondo de pensiones recaudador, seleccionado por el afiliado al momento de suscribir el formulario Solicitud Convenio"
+},
+{
+  "id": 433,
+  "pregunta": "¿Qué organismo administra el Bono por hijo nacido vivo?",
+  "alternativas": [
+    "El Ministerio de Salud",
+    "El IPS",
+    "La Superintendencia de Pensiones",
+    "El Banco Central"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "El IPS"
+},
+{
+  "id": 434,
+  "pregunta": "¿Qué organismo es responsable de la fiscalización de las AFP?",
+  "alternativas": [
+    "El Banco Central",
+    "La Superintendencia de Pensiones",
+    "El Ministerio de Hacienda",
+    "La Tesorería General de la República"
+  ],
+  "respuestaLetra": "b",
+  "respuestaTexto": "La Superintendencia de Pensiones"
+}
+
 
 ]

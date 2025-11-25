@@ -2,25 +2,66 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Banco Oficial de Preguntas AFP</title>
+  <title>Cuestionario AFP</title>
   <style>
-    body { font-family: Arial, sans-serif; margin: 20px; background: #f9f9f9; }
-    h1 { text-align: center; }
-    input { width: 100%; padding: 10px; margin-bottom: 20px; font-size: 16px; }
-    .pregunta { 
-      margin-bottom: 20px; 
-      padding: 15px; 
-      border: 1px solid #ccc; 
-      border-radius: 5px; 
-      background: #fff; 
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f4f8fb;
+      color: #333;
     }
-    .respuesta { color: green; font-weight: bold; }
-    .contador { margin-bottom: 15px; font-style: italic; }
+    h1 {
+      text-align: center;
+      color: #005baa; /* Azul ProVida */
+      font-size: 2.2em;
+      margin-bottom: 5px;
+    }
+    .indicacion {
+      text-align: center;
+      font-size: 0.9em;
+      color: #555;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+    input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      font-size: 18px;
+      border: 2px solid #005baa;
+      border-radius: 5px;
+    }
+    .pregunta {
+      margin-bottom: 20px;
+      padding: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      background: #fff;
+      font-size: 17px;
+      line-height: 1.5;
+    }
+    .pregunta strong {
+      color: #005baa;
+    }
+    .respuesta {
+      color: #008000; /* Verde ProVida */
+      font-weight: bold;
+    }
+    .contador {
+      margin-bottom: 15px;
+      font-style: italic;
+      color: #555;
+    }
+    mark {
+      background: #ffeb3b;
+      padding: 0 2px;
+    }
   </style>
 </head>
 <body>
-  <h1>Banco Oficial de Preguntas AFP</h1>
-  <input type="text" id="buscador" placeholder="Escribe palabra o frase (ej: tributaria, opción tributaria)...">
+  <h1>Cuestionario AFP</h1>
+  <div class="indicacion">Puedes buscar por palabra o por frase exacta. Ejemplo: <em>tributaria</em> o <em>"opción tributaria"</em></div>
+  <input type="text" id="buscador" placeholder='Escribe palabra o frase (ej: tributaria o "opción tributaria")...'>
   <div id="contador" class="contador"></div>
   <div id="resultados"></div>
 
@@ -38,7 +79,17 @@
         .replace(/[^\w\s]/g, "");        // elimina puntuación
     }
 
-    function mostrarPreguntas(lista) {
+    // Resaltar coincidencias
+    function resaltar(texto, palabras) {
+      let resultado = texto;
+      palabras.forEach(palabra => {
+        const regex = new RegExp(`(${palabra})`, "gi");
+        resultado = resultado.replace(regex, "<mark>$1</mark>");
+      });
+      return resultado;
+    }
+
+    function mostrarPreguntas(lista, palabras=[]) {
       resultados.innerHTML = "";
       contador.innerHTML = `Se encontraron ${lista.length} preguntas`;
       if (lista.length === 0) {
@@ -48,7 +99,7 @@
       lista.forEach(p => {
         resultados.innerHTML += `
           <div class="pregunta">
-            <strong>Pregunta ${p.id}:</strong> ${p.pregunta}<br>
+            <strong>Pregunta ${p.id}:</strong> ${resaltar(p.pregunta, palabras)}<br>
             a. ${p.alternativas[0]}<br>
             b. ${p.alternativas[1]}<br>
             c. ${p.alternativas[2]}<br>
@@ -60,37 +111,52 @@
     }
 
     let preguntas = [];
+    let timeout;
 
     fetch("preguntas.json")
       .then(resp => resp.json())
       .then(data => {
-        preguntas = data;
+        // Preprocesar: guardar versión normalizada de cada pregunta
+        preguntas = data.map(p => ({
+          ...p,
+          preguntaNormalizada: normalizar(p.pregunta)
+        }));
         mostrarPreguntas(preguntas);
 
         buscador.addEventListener("input", function() {
-          const texto = normalizar(this.value.trim());
-          if (texto === "") {
-            mostrarPreguntas(preguntas);
-          } else {
-            const filtradas = preguntas.filter(p => {
-              const campos = [
-                normalizar(p.pregunta),
-                normalizar(p.respuestaTexto),
-                normalizar(p.respuestaLetra),
-                ...p.alternativas.map(a => normalizar(a)),
-                p.tema ? normalizar(p.tema) : ""
-              ];
-              // Coincidencia directa de la frase completa en cualquier campo
-              return campos.some(campo => campo.includes(texto));
-            });
-            mostrarPreguntas(filtradas);
-          }
+          clearTimeout(timeout);
+          timeout = setTimeout(() => {
+            ejecutarBusqueda(this.value.trim());
+          }, 250); // debounce: espera 250ms antes de buscar
         });
       })
       .catch(err => {
         resultados.innerHTML = "<p>Error al cargar preguntas.json. Verifica que esté en la misma carpeta que index.html.</p>";
         console.error(err);
       });
+
+    function ejecutarBusqueda(texto) {
+      if (texto === "") {
+        mostrarPreguntas(preguntas);
+        return;
+      }
+
+      if (texto.startsWith('"') && texto.endsWith('"')) {
+        // búsqueda exacta
+        texto = normalizar(texto.slice(1, -1));
+        const filtradas = preguntas.filter(p =>
+          p.preguntaNormalizada.includes(texto)
+        );
+        mostrarPreguntas(filtradas, [texto]);
+      } else {
+        // búsqueda por palabras
+        const palabras = normalizar(texto).split(/\s+/);
+        const filtradas = preguntas.filter(p =>
+          palabras.every(palabra => p.preguntaNormalizada.includes(palabra))
+        );
+        mostrarPreguntas(filtradas, palabras);
+      }
+    }
   </script>
 </body>
 </html>
